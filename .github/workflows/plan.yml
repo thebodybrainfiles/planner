@@ -1,0 +1,33 @@
+name: Inplannen in Buffer
+on:
+  push:
+    branches: [main]
+    paths: [schedule.json]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Alleen deze post-id (leeg = alles)"
+        required: false
+permissions:
+  contents: write
+concurrency: plan
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Posts inplannen
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: python plan.py
+      - name: Bijhouden wat ingepland is
+        if: always()
+        run: |
+          git config user.name "planner-bot"
+          git config user.email "planner-bot@users.noreply.github.com"
+          git add planned.json
+          git diff --cached --quiet || (git commit -m "Ingepland bijgewerkt" && git push)

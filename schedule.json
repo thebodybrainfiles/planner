@@ -1,0 +1,14 @@
+{
+  "_uitleg": "Tijden in UTC. NL-tijd = UTC + 1 uur.",
+  "posts": [
+    {
+      "id": "w1-dag2",
+      "due": "2026-12-03T14:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-2/reel.mp4"
+      ],
+      "caption": "Small organ, big appetite.\n\nYour brain is about 2% of your body weight, but it uses about 20% of your energy. Every single day.\n\nSource: Raichle & Gusnard, PNAS, 2002\n\n#brainfacts #neuroscience #humanbody #didyouknow #science"
+    }
+  ]
+}
