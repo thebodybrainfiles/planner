@@ -9,6 +9,56 @@
         "posts/week-1/dag-2/reel.mp4"
       ],
       "caption": "Small organ, big appetite.\n\nYour brain is about 2% of your body weight, but it uses about 20% of your energy. Every single day.\n\nSource: Raichle & Gusnard, PNAS, 2002\n\n#brainfacts #neuroscience #humanbody #didyouknow #science"
+    },
+    {
+      "id": "w1-dag3",
+      "due": "2026-12-05T03:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-3/1.jpg",
+        "posts/week-1/dag-3/2.jpg",
+        "posts/week-1/dag-3/3.jpg"
+      ],
+      "caption": "Myth vs. fact: the 10% brain idea.\n\nScientists call it \"100 percent a myth.\" You use all of your brain, and it burns about 20% of your energy to keep it all running.\n\nDid you believe this one? 👇\n\nSources: MIT McGovern Institute, 2024 · Raichle & Gusnard, PNAS, 2002\n\n#mythvsfact #brainfacts #neuroscience #brainmyths #science"
+    },
+    {
+      "id": "w1-dag4",
+      "due": "2026-12-06T02:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-4/1.jpg",
+        "posts/week-1/dag-4/2.jpg"
+      ],
+      "caption": "The \"happy chemical\" has a surprising home.\n\nScientists estimate that about 90% of your body's serotonin is made in your digestive tract, not in your brain. And certain gut bacteria help make it.\n\nSource: Yano et al., Cell, 2015 (via Caltech)\n\n#serotonin #guthealth #gutbrainaxis #bodyfacts #science"
+    },
+    {
+      "id": "w1-dag5",
+      "due": "2026-12-07T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-5/reel.mp4"
+      ],
+      "caption": "You've probably heard \"100 billion neurons.\"\n\nWhen scientists actually counted, they found about 86 billion in the adult brain.\n\nSource: Azevedo et al., Journal of Comparative Neurology, 2009\n\n#brainfacts #neurons #neuroscience #didyouknow #science"
+    },
+    {
+      "id": "w1-dag6",
+      "due": "2026-12-08T00:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-6/1.jpg",
+        "posts/week-1/dag-6/2.jpg",
+        "posts/week-1/dag-6/3.jpg"
+      ],
+      "caption": "Myth vs. fact: sugar and hyper kids.\n\nA large review of studies found that sugar does not affect children's behavior or thinking. A small effect in some kids can't be fully ruled out.\n\nSurprised? 👇\n\nSource: Wolraich et al., JAMA, 1995\n\n#mythvsfact #parentingfacts #sugarmyth #brainfacts #science"
+    },
+    {
+      "id": "w1-dag7",
+      "due": "2026-12-09T00:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-7/reel.mp4"
+      ],
+      "caption": "Quick reminder: your brain hears from your gut all day long.\n\nMost signals in your vagus nerve travel up, from gut to brain.\n\nSource: Breit et al., Frontiers in Psychiatry, 2018\n\n#gutbrainaxis #vagusnerve #bodyfacts #brainfacts #neuroscience"
     }
   ]
 }
