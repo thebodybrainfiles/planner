@@ -50,12 +50,12 @@ def main():
         for f in p["files"]:
             url = RAW + f
             assets.append({"video": {"url": url}} if f.endswith(".mp4") else {"image": {"url": url}})
+        kind = {"reel": "reel", "story": "story"}.get(p["type"], "post")
         inp = {
-            "text": p["caption"], "channelId": channel_id,
+            "text": "" if kind == "story" else p["caption"], "channelId": channel_id,
             "schedulingType": "automatic", "mode": "customScheduled", "dueAt": p["due"],
             "assets": assets,
-            "metadata": {"instagram": {"type": "reel" if p["type"] == "reel" else "post",
-                                       "shouldShareToFeed": True}},
+            "metadata": {"instagram": {"type": kind, "shouldShareToFeed": kind != "story"}},
         }
         res = gql(MUTATION, {"input": inp})["createPost"]
         if "post" in res:
