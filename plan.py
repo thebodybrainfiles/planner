@@ -26,6 +26,8 @@ def instagram_channel():
                     {"id": o["id"]})["channels"]
         for c in chans:
             if c["service"].lower() == "instagram":
+                global ORG_ID
+                ORG_ID = o["id"]
                 return c["id"], c["name"]
     raise SystemExit("Geen Instagram-kanaal gevonden in Buffer.")
 
@@ -92,6 +94,20 @@ def main():
             del planned[pid]
     channel_id, name = instagram_channel()
     print(f"Kanaal: {name} ({channel_id})")
+    # Opruimen: alles wat in Buffer staat maar niet in planned.json (dubbele posts) weghalen,
+    # en wat in planned.json staat maar niet meer in Buffer opnieuw laten inplannen.
+    res = gql("""query($input: PostsInput!) { posts(first: 100, input: $input) { edges { node { id dueAt } } } }""",
+              {"input": {"organizationId": ORG_ID, "filter": {"channelIds": [channel_id], "status": ["scheduled"]}}})
+    in_buffer = {e["node"]["id"]: e["node"]["dueAt"] for e in res["posts"]["edges"]}
+    known = {v["buffer_id"] for v in planned.values()}
+    for bid, due in in_buffer.items():
+        if bid not in known:
+            r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }", {"input": {"id": bid}})
+            print(f"DUBBEL WEG {bid} ({due}): {r['deletePost']['__typename']}")
+    for pid, info in list(planned.items()):
+        if info["buffer_id"] not in in_buffer and parse(info["due"]) > now + timedelta(minutes=10):
+            print(f"NIET MEER IN BUFFER {pid}: opnieuw inplannen")
+            del planned[pid]
     failed = False
     for p in expand(schedule["posts"]):
         if p["id"] in planned or (only and p["id"] != only):
