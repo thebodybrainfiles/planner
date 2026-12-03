@@ -68,6 +68,14 @@ def main():
     now = datetime.now(timezone.utc)
     planned = json.load(open("planned.json")) if os.path.exists("planned.json") else {}
     only = os.environ.get("ONLY", "").strip()
+    # Posts die verder weg liggen dan het venster even uit Buffer halen; ze komen vanzelf terug als ze dichterbij zijn.
+    for pid, info in list(planned.items()):
+        due = parse(info["due"])
+        if due > now + timedelta(hours=WINDOW_H):
+            r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+                    {"input": {"id": info["buffer_id"]}})
+            print(f"TERUG IN WACHTRIJ {pid} ({info['due']}): {r['deletePost']['__typename']}")
+            del planned[pid]
     channel_id, name = instagram_channel()
     print(f"Kanaal: {name} ({channel_id})")
     failed = False
