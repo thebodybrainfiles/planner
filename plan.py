@@ -39,7 +39,7 @@ mutation($input: CreatePostInput!) {
   }
 }"""
 
-WINDOW_H = float(os.environ.get("WINDOW_HOURS", "48"))  # alleen posts binnen dit venster inplannen (Buffer gratis: max 10)
+WINDOW_H = float(os.environ.get("WINDOW_HOURS", "36"))  # alleen posts binnen dit venster inplannen (Buffer gratis: max 10)
 
 def parse(ts):
     return datetime.fromisoformat(ts.replace("Z", "+00:00"))

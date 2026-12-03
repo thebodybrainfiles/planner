@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: [schedule.json]
   schedule:
-    - cron: "17 */3 * * *"   # elke 3 uur: plant wat binnen 48 uur gepland staat
+    - cron: "17 */3 * * *"   # elke 3 uur: plant wat binnen 36 uur gepland staat
   workflow_dispatch:
     inputs:
       only:
