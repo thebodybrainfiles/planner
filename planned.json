@@ -22,5 +22,9 @@
   "x1-dutje-story": {
     "buffer_id": "6b115fb02cb063da83e28149",
     "due": "2026-12-04T20:20:00.000Z"
+  },
+  "w1-dag2-story": {
+    "buffer_id": "6b115fdd2981d89f6ce7b5a1",
+    "due": "2026-12-03T14:20:00.000Z"
   }
 }
