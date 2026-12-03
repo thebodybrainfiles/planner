@@ -53,7 +53,17 @@ def expand(posts):
             out.append({"id": p["id"] + "-story", "due": due, "type": "story", "files": [st], "caption": ""})
     return out
 
+def introspect():
+    q = """query { __schema { mutationType { fields { name args { name type { name kind ofType { name } } } } } } }"""
+    for f in gql(q)["__schema"]["mutationType"]["fields"]:
+        print("MUTATION", f["name"], [a["name"] + ":" + str(a["type"]) for a in f["args"]])
+    for t in ["DeletePostInput", "PostId"]:
+        r = gql('query($n:String!){ __type(name:$n){ name kind inputFields { name type { name kind ofType { name } } } } }', {"n": t})
+        print("TYPE", t, r)
+
 def main():
+    if os.environ.get("INTROSPECT"):
+        introspect(); return
     schedule = json.load(open("schedule.json"))
     now = datetime.now(timezone.utc)
     planned = json.load(open("planned.json")) if os.path.exists("planned.json") else {}

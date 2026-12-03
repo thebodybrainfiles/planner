@@ -10,6 +10,9 @@ on:
       only:
         description: "Alleen deze post-id (leeg = alles)"
         required: false
+      introspect:
+        description: "1 = alleen API-schema tonen (test)"
+        required: false
 permissions:
   contents: write
 concurrency: plan
@@ -25,6 +28,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ONLY: ${{ github.event.inputs.only }}
+          INTROSPECT: ${{ github.event.inputs.introspect }}
         run: python plan.py
       - name: Bijhouden wat ingepland is
         if: always()
