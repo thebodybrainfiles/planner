@@ -7,36 +7,20 @@
     "buffer_id": "6b101dbd68fa7a42c521687e",
     "due": "2026-12-05T03:00:00.000Z"
   },
-  "w1-dag4": {
-    "buffer_id": "6b101dbd35fdc3d8fecb62fc",
-    "due": "2026-12-06T02:00:00.000Z"
+  "x1-slaap": {
+    "buffer_id": "6b115faca852863982b2da2b",
+    "due": "2026-12-04T14:00:00.000Z"
   },
-  "w1-dag5": {
-    "buffer_id": "6b101dbdaca318e85e6d8a80",
-    "due": "2026-12-07T02:00:00.000Z"
+  "x1-slaap-story": {
+    "buffer_id": "6b115fae5da6c0f64cb51d0b",
+    "due": "2026-12-04T14:20:00.000Z"
   },
-  "w1-dag6": {
-    "buffer_id": "6b101dbecab76a50fc3990d4",
-    "due": "2026-12-08T00:00:00.000Z"
+  "x1-dutje": {
+    "buffer_id": "6b115faf5da6c0f64cb523b2",
+    "due": "2026-12-04T20:00:00.000Z"
   },
-  "w1-dag7": {
-    "buffer_id": "6b101dbeeeac6c88db875daa",
-    "due": "2026-12-09T00:00:00.000Z"
-  },
-  "w2-dag1": {
-    "buffer_id": "6b10253e0601ddd966fd6c4b",
-    "due": "2026-12-09T17:00:00.000Z"
-  },
-  "w2-dag2": {
-    "buffer_id": "6b10253ff0480a8d70091999",
-    "due": "2026-12-10T14:00:00.000Z"
-  },
-  "w2-dag3": {
-    "buffer_id": "6b1025401053f76b5e59f10c",
-    "due": "2026-12-12T03:00:00.000Z"
-  },
-  "w2-dag4": {
-    "buffer_id": "6b10254067b1ec9202811869",
-    "due": "2026-12-13T02:00:00.000Z"
+  "x1-dutje-story": {
+    "buffer_id": "6b115fb02cb063da83e28149",
+    "due": "2026-12-04T20:20:00.000Z"
   }
 }
