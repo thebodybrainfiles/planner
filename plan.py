@@ -69,7 +69,25 @@ def introspect():
         r = gql('query($n:String!){ __type(name:$n){ name kind inputFields { name type { name kind ofType { name } } } } }', {"n": t})
         print("TYPE", t, r)
 
+def status():
+    """Toon recente posts in Buffer met status sent/error (controle)."""
+    ch, _ = instagram_channel()
+    t = gql('query{ __type(name:"Post"){ fields { name } } }')["__type"]["fields"]
+    names = [f["name"] for f in t]
+    print("POST-VELDEN", names)
+    extra = " ".join(n for n in ["status", "sentAt", "error", "errorMessage", "externalLink", "text"] if n in names and n != "error")
+    for st in ["sent", "error"]:
+        try:
+            r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:20, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
+                    {"o": ORG_ID, "c": [ch]})
+            for e in r["posts"]["edges"]:
+                print("STATUS", st, json.dumps(e["node"])[:300])
+        except SystemExit as ex:
+            print("STATUS-FOUT", st, ex)
+
 def main():
+    if os.environ.get("INTROSPECT") == "status":
+        status(); return
     if os.environ.get("INTROSPECT"):
         introspect(); return
     schedule = json.load(open("schedule.json"))
