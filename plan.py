@@ -1,6 +1,7 @@
 """Zet nieuwe posts uit schedule.json klaar in Buffer (via de Buffer API).
 Draait in GitHub Actions. Posts die al ingepland zijn staan in planned.json en worden overgeslagen."""
 import json, os, sys, urllib.request
+from datetime import datetime, timedelta, timezone
 
 API = "https://api.buffer.com"
 KEY = os.environ["BUFFER_API_KEY"]
@@ -36,16 +37,39 @@ mutation($input: CreatePostInput!) {
   }
 }"""
 
+WINDOW_H = float(os.environ.get("WINDOW_HOURS", "48"))  # alleen posts binnen dit venster inplannen (Buffer gratis: max 10)
+
+def parse(ts):
+    return datetime.fromisoformat(ts.replace("Z", "+00:00"))
+
+def expand(posts):
+    """Elke post met 'story' krijgt automatisch een verhaal 20 min later."""
+    out = []
+    for p in posts:
+        out.append(p)
+        st = p.get("story")
+        if st:
+            due = (parse(p["due"]) + timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            out.append({"id": p["id"] + "-story", "due": due, "type": "story", "files": [st], "caption": ""})
+    return out
+
 def main():
     schedule = json.load(open("schedule.json"))
+    now = datetime.now(timezone.utc)
     planned = json.load(open("planned.json")) if os.path.exists("planned.json") else {}
     only = os.environ.get("ONLY", "").strip()
     channel_id, name = instagram_channel()
     print(f"Kanaal: {name} ({channel_id})")
     failed = False
-    for p in schedule["posts"]:
+    for p in expand(schedule["posts"]):
         if p["id"] in planned or (only and p["id"] != only):
             continue
+        due = parse(p["due"])
+        if due < now + timedelta(minutes=10):
+            print(f"OVERGESLAGEN {p['id']}: tijd is al voorbij")
+            continue
+        if not only and due > now + timedelta(hours=WINDOW_H):
+            continue  # later aan de beurt
         assets = []
         for f in p["files"]:
             url = RAW + f
@@ -62,8 +86,9 @@ def main():
             planned[p["id"]] = {"buffer_id": res["post"]["id"], "due": res["post"]["dueAt"]}
             print(f"OK  {p['id']} -> {res['post']['dueAt']}")
         else:
-            failed = True
             print(f"FOUT {p['id']}: {res.get('message')}")
+            if p["type"] != "story":   # een mislukt verhaal laat de rest niet falen
+                failed = True
     json.dump(planned, open("planned.json", "w"), indent=2)
     if failed:
         sys.exit(1)
