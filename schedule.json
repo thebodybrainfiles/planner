@@ -186,7 +186,7 @@
   },
   {
    "id": "w2-dag6",
-   "due": "2026-12-15T00:00:00Z",
+   "due": "2026-12-12T03:00:00Z",
    "type": "carousel",
    "files": [
     "posts/week-2/dag-6/1.jpg",
@@ -197,7 +197,7 @@
   },
   {
    "id": "w2-dag7",
-   "due": "2026-12-16T00:00:00Z",
+   "due": "2026-12-13T02:00:00Z",
    "type": "reel",
    "files": [
     "posts/week-2/dag-7/reel.mp4"
