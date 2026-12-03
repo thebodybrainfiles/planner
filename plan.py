@@ -76,6 +76,14 @@ def main():
                     {"input": {"id": info["buffer_id"]}})
             print(f"TERUG IN WACHTRIJ {pid} ({info['due']}): {r['deletePost']['__typename']}")
             del planned[pid]
+    # Is de tijd van een al ingeplande post veranderd? Dan opnieuw inplannen.
+    wanted = {p["id"]: parse(p["due"]) for p in expand(schedule["posts"])}
+    for pid, info in list(planned.items()):
+        if pid in wanted and parse(info["due"]) != wanted[pid] and parse(info["due"]) > now + timedelta(minutes=10):
+            r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+                    {"input": {"id": info["buffer_id"]}})
+            print(f"NIEUWE TIJD {pid}: {r['deletePost']['__typename']}")
+            del planned[pid]
     channel_id, name = instagram_channel()
     print(f"Kanaal: {name} ({channel_id})")
     failed = False

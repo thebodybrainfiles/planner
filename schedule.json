@@ -12,18 +12,8 @@
    "story": "posts/week-1/dag-2/reel.mp4"
   },
   {
-   "id": "x1-slaap",
-   "due": "2026-12-04T14:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/extra-1/slaap/reel.mp4"
-   ],
-   "story": "posts/extra-1/slaap/reel.mp4",
-   "caption": "One sleepless night, and your brain's alarm gets louder.\n\nIn a UC Berkeley brain scan study, people who stayed awake for 35 hours showed over 60% more reaction in the amygdala, the brain's emotional center, when they saw upsetting images. A normal night of sleep kept it calm.\n\nSo if everything feels like a lot after a bad night, that's your brain, not you.\n\nHow many hours did you sleep last night? 🌙\n\nSource: Yoo et al., Current Biology, 2007\n\n#sleepscience #brainfacts #neuroscience #sleep #mentalhealthfacts"
-  },
-  {
    "id": "x1-dutje",
-   "due": "2026-12-04T20:00:00Z",
+   "due": "2026-12-04T14:00:00Z",
    "type": "carousel",
    "files": [
     "posts/extra-1/dutje/1.jpg",
@@ -32,6 +22,16 @@
    ],
    "story": "posts/extra-1/dutje/story.jpg",
    "caption": "The best nap might be shorter than you think.\n\nIn a study of 24 people who had slept only about 5 hours, researchers tested naps of 5, 10, 20 and 30 minutes. The 10-minute nap gave an instant boost in alertness and focus, lasting up to 155 minutes. The 30-minute nap first left people groggy.\n\nTeam power nap or team no nap? 😴\n\nSave this for your next afternoon slump.\n\nSource: Brooks & Lack, Sleep, 2006\n\n#brainhack #powernap #sleepscience #brainfacts #productivity"
+  },
+  {
+   "id": "x1-slaap",
+   "due": "2026-12-04T20:00:00Z",
+   "type": "reel",
+   "files": [
+    "posts/extra-1/slaap/reel.mp4"
+   ],
+   "story": "posts/extra-1/slaap/reel.mp4",
+   "caption": "One sleepless night, and your brain's alarm gets louder.\n\nIn a UC Berkeley brain scan study, people who stayed awake for 35 hours showed over 60% more reaction in the amygdala, the brain's emotional center, when they saw upsetting images. A normal night of sleep kept it calm.\n\nSo if everything feels like a lot after a bad night, that's your brain, not you.\n\nHow many hours did you sleep last night? 🌙\n\nSource: Yoo et al., Current Biology, 2007\n\n#sleepscience #brainfacts #neuroscience #sleep #mentalhealthfacts"
   },
   {
    "id": "w1-dag3",
