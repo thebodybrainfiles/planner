@@ -76,7 +76,7 @@ def status():
     names = [f["name"] for f in t]
     print("POST-VELDEN", names)
     extra = " ".join(n for n in ["status", "sentAt", "error", "errorMessage", "externalLink", "text"] if n in names and n != "error")
-    for st in ["sent", "error"]:
+    for st in ["sent", "error", "sending", "scheduled"]:
         try:
             r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:20, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
                     {"o": ORG_ID, "c": [ch]})
