@@ -13,7 +13,7 @@
   },
   {
    "id": "x1-dutje",
-   "due": "2026-12-04T14:00:00Z",
+   "due": "2026-12-03T20:00:00Z",
    "type": "carousel",
    "files": [
     "posts/extra-1/dutje/1-licht.jpg",
@@ -25,7 +25,7 @@
   },
   {
    "id": "x1-slaap",
-   "due": "2026-12-04T20:00:00Z",
+   "due": "2026-12-04T14:00:00Z",
    "type": "reel",
    "files": [
     "posts/extra-1/slaap/reel.mp4"
@@ -35,7 +35,7 @@
   },
   {
    "id": "w1-dag3",
-   "due": "2026-12-05T03:00:00Z",
+   "due": "2026-12-04T20:00:00Z",
    "type": "carousel",
    "files": [
     "posts/week-1/dag-3/1.jpg",
@@ -46,7 +46,7 @@
   },
   {
    "id": "x1-mix",
-   "due": "2026-12-05T14:00:00Z",
+   "due": "2026-12-05T03:00:00Z",
    "type": "reel",
    "files": [
     "posts/extra-1/mix/reel.mp4"
@@ -56,7 +56,7 @@
   },
   {
    "id": "w1-dag4",
-   "due": "2026-12-06T02:00:00Z",
+   "due": "2026-12-05T14:00:00Z",
    "type": "carousel",
    "files": [
     "posts/week-1/dag-4/1.jpg",
@@ -66,7 +66,7 @@
   },
   {
    "id": "x1-water",
-   "due": "2026-12-06T14:00:00Z",
+   "due": "2026-12-06T02:00:00Z",
    "type": "carousel",
    "files": [
     "posts/extra-1/water/1.jpg",
@@ -75,6 +75,18 @@
    ],
    "story": "posts/extra-1/water/story.jpg",
    "caption": "Myth vs. fact: 8 glasses of water a day.\n\nA scientific review searched for the evidence behind \"8 glasses a day\" and found no studies supporting it for healthy adults. Drinks like coffee and tea can count toward your total, and your body is very good at keeping its water balance.\n\nDo you need more in hot weather or during hard exercise? Yes.\n\nDid you grow up with the 8-glasses rule? 💧\n\nSource: Valtin, American Journal of Physiology, 2002\n\n#mythvsfact #hydration #healthmyths #bodyfacts #sciencefacts"
+  },
+  {
+   "id": "x1-quiz",
+   "due": "2026-12-06T14:00:00Z",
+   "type": "carousel",
+   "files": [
+    "posts/extra-1/quiz/1.jpg",
+    "posts/extra-1/quiz/2.jpg",
+    "posts/extra-1/quiz/3.jpg"
+   ],
+   "story": "posts/extra-1/quiz/story.jpg",
+   "caption": "Stop rereading your notes. Quiz yourself instead.\n\nIn a study, students either reread a text or tested themselves on it. A week later, the students who tested themselves remembered more. The rereaders just felt more confident.\n\nHow to: read it once, close the book, write down what you remember, then check what you missed.\n\nSave this for your next exam or course. 📝\n\nSource: Roediger & Karpicke, Psychological Science, 2006\n\n#brainhack #studytips #learningtips #memory #brainfacts"
   },
   {
    "id": "w1-dag5",
@@ -110,16 +122,15 @@
    "caption": "Myth vs. fact: sugar and hyper kids.\n\nA large review of studies found that sugar does not affect children's behavior or thinking. A small effect in some kids can't be fully ruled out.\n\nSurprised? 👇\n\nSource: Wolraich et al., JAMA, 1995\n\n#mythvsfact #parentingfacts #sugarmyth #brainfacts #science"
   },
   {
-   "id": "x1-quiz",
+   "id": "w2-dag1",
    "due": "2026-12-08T14:00:00Z",
    "type": "carousel",
    "files": [
-    "posts/extra-1/quiz/1.jpg",
-    "posts/extra-1/quiz/2.jpg",
-    "posts/extra-1/quiz/3.jpg"
+    "posts/week-2/dag-1/1.jpg",
+    "posts/week-2/dag-1/2.jpg",
+    "posts/week-2/dag-1/3.jpg"
    ],
-   "story": "posts/extra-1/quiz/story.jpg",
-   "caption": "Stop rereading your notes. Quiz yourself instead.\n\nIn a study, students either reread a text or tested themselves on it. A week later, the students who tested themselves remembered more. The rereaders just felt more confident.\n\nHow to: read it once, close the book, write down what you remember, then check what you missed.\n\nSave this for your next exam or course. 📝\n\nSource: Roediger & Karpicke, Psychological Science, 2006\n\n#brainhack #studytips #learningtips #memory #brainfacts"
+   "caption": "Feeling stressed? Try this simple brain hack.\n\nName the feeling. In a brain scan study, putting an emotion into words (like “angry”) lowered activity in the amygdala, your brain’s alarm center.\n\nNext time, try: “I feel anxious.” One word is a start.\n\nSave this for later 🤎\n\nSource: Lieberman et al., Psychological Science, 2007\n\n#brainhacks #emotions #stressrelief #neuroscience #mindset"
   },
   {
    "id": "w1-dag7",
@@ -132,29 +143,8 @@
    "story": "posts/week-1/dag-7/reel.mp4"
   },
   {
-   "id": "w2-dag1",
-   "due": "2026-12-09T17:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-2/dag-1/1.jpg",
-    "posts/week-2/dag-1/2.jpg",
-    "posts/week-2/dag-1/3.jpg"
-   ],
-   "caption": "Feeling stressed? Try this simple brain hack.\n\nName the feeling. In a brain scan study, putting an emotion into words (like “angry”) lowered activity in the amygdala, your brain’s alarm center.\n\nNext time, try: “I feel anxious.” One word is a start.\n\nSave this for later 🤎\n\nSource: Lieberman et al., Psychological Science, 2007\n\n#brainhacks #emotions #stressrelief #neuroscience #mindset"
-  },
-  {
-   "id": "w2-dag2",
-   "due": "2026-12-10T14:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-2/dag-2/reel.mp4"
-   ],
-   "caption": "Stuck on a problem? Take it for a walk.\n\nIn Stanford studies, 81–100% of people came up with more creative ideas while walking than while sitting. Walking on a treadmill indoors worked too.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
-   "story": "posts/week-2/dag-2/reel.mp4"
-  },
-  {
    "id": "w2-dag3",
-   "due": "2026-12-12T03:00:00Z",
+   "due": "2026-12-09T14:00:00Z",
    "type": "carousel",
    "files": [
     "posts/week-2/dag-3/1.jpg",
@@ -164,8 +154,28 @@
    "caption": "Myth vs. fact: left-brained vs. right-brained.\n\nResearchers looked at brain scans of 1,011 people. They found no sign that people use one side of the brain more than the other overall. Your brain works as a team.\n\nWhich side did you think you were? 👇\n\nSource: Nielsen et al., PLOS ONE, 2013\n\n#mythvsfact #brainmyths #brainfacts #neuroscience #psychology"
   },
   {
+   "id": "w2-dag2",
+   "due": "2026-12-10T02:00:00Z",
+   "type": "reel",
+   "files": [
+    "posts/week-2/dag-2/reel.mp4"
+   ],
+   "caption": "Stuck on a problem? Take it for a walk.\n\nIn Stanford studies, 81–100% of people came up with more creative ideas while walking than while sitting. Walking on a treadmill indoors worked too.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
+   "story": "posts/week-2/dag-2/reel.mp4"
+  },
+  {
+   "id": "w2-dag5",
+   "due": "2026-12-10T14:00:00Z",
+   "type": "reel",
+   "files": [
+    "posts/week-2/dag-5/reel.mp4"
+   ],
+   "caption": "Want a habit that sticks? Use an if-then plan.\n\n“If it’s 7 am, then I put on my shoes.” Across 94 studies, if-then plans helped people reach their goals.\n\nWhat’s your if-then? 👇\n\nSource: Gollwitzer & Sheeran, Advances in Experimental Social Psychology, 2006\n\n#brainhacks #habits #psychology #productivity #selfimprovement",
+   "story": "posts/week-2/dag-5/reel.mp4"
+  },
+  {
    "id": "w2-dag4",
-   "due": "2026-12-13T02:00:00Z",
+   "due": "2026-12-11T02:00:00Z",
    "type": "carousel",
    "files": [
     "posts/week-2/dag-4/1.jpg",
@@ -173,16 +183,6 @@
     "posts/week-2/dag-4/3.jpg"
    ],
    "caption": "A 5-minute breath that lifts your mood.\n\nThe cyclic sigh: breathe in through your nose, take a second short sip of air, then breathe out slowly through your mouth. Repeat for about 5 minutes.\n\nIn a one-month study of 111 people, this improved mood more than mindfulness meditation.\n\nSave this and try it today 🤎\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#brainhacks #breathwork #stressrelief #nervoussystem #science"
-  },
-  {
-   "id": "w2-dag5",
-   "due": "2026-12-14T02:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-2/dag-5/reel.mp4"
-   ],
-   "caption": "Want a habit that sticks? Use an if-then plan.\n\n“If it’s 7 am, then I put on my shoes.” Across 94 studies, if-then plans helped people reach their goals.\n\nWhat’s your if-then? 👇\n\nSource: Gollwitzer & Sheeran, Advances in Experimental Social Psychology, 2006\n\n#brainhacks #habits #psychology #productivity #selfimprovement",
-   "story": "posts/week-2/dag-5/reel.mp4"
   },
   {
    "id": "w2-dag6",
