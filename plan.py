@@ -57,6 +57,12 @@ def introspect():
     q = """query { __schema { mutationType { fields { name args { name type { name kind ofType { name } } } } } } }"""
     for f in gql(q)["__schema"]["mutationType"]["fields"]:
         print("MUTATION", f["name"], [a["name"] + ":" + str(a["type"]) for a in f["args"]])
+    q2 = """query { __schema { queryType { fields { name args { name type { name kind ofType { name } } } } } } }"""
+    for f in gql(q2)["__schema"]["queryType"]["fields"]:
+        print("QUERY", f["name"], [a["name"] + ":" + str(a["type"]) for a in f["args"]])
+    for t in ["PostsInput", "PostsFiltersInput", "PostConnection", "PostsConnection", "Post", "PostStatus"]:
+        r = gql('query($n:String!){ __type(name:$n){ name kind enumValues { name } inputFields { name type { name kind ofType { name } } } fields { name type { name kind ofType { name } } } } }', {"n": t})
+        print("TYPE", t, r)
     for t in ["DeletePostInput", "PostId"]:
         r = gql('query($n:String!){ __type(name:$n){ name kind inputFields { name type { name kind ofType { name } } } } }', {"n": t})
         print("TYPE", t, r)

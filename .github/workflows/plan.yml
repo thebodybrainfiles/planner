@@ -36,4 +36,4 @@ jobs:
           git config user.name "planner-bot"
           git config user.email "planner-bot@users.noreply.github.com"
           git add planned.json
-          git diff --cached --quiet || (git commit -m "Ingepland bijgewerkt" && git push)
+          git diff --cached --quiet || (git commit -m "Ingepland bijgewerkt" && (git push || (git pull --rebase && git push)))
