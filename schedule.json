@@ -1,320 +1,342 @@
 {
- "_uitleg": "Tijden in UTC. NL-tijd = UTC + 1 uur.",
- "posts": [
-  {
-   "id": "w1-dag2",
-   "due": "2026-12-03T14:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-1/dag-2/reel.mp4"
-   ],
-   "caption": "Small organ, big appetite.\n\nYour brain is about 2% of your body weight, but it uses about 20% of your energy. Every single day.\n\nSource: Raichle & Gusnard, PNAS, 2002\n\n#brainfacts #neuroscience #humanbody #didyouknow #science",
-   "story": "posts/week-1/dag-2/reel.mp4"
-  },
-  {
-   "id": "x1-dutje",
-   "due": "2026-12-03T20:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-1/dutje/1-licht.jpg",
-    "posts/extra-1/dutje/2.jpg",
-    "posts/extra-1/dutje/3.jpg"
-   ],
-   "story": "posts/extra-1/dutje/story.jpg",
-   "caption": "The best nap might be shorter than you think.\n\nIn a study of 24 people who had slept only about 5 hours, researchers tested naps of 5, 10, 20 and 30 minutes. The 10-minute nap gave an instant boost in alertness and focus, lasting up to 155 minutes. The 30-minute nap first left people groggy.\n\nTeam power nap or team no nap? 😴\n\nSave this for your next afternoon slump.\n\nSource: Brooks & Lack, Sleep, 2006\n\n#brainhack #powernap #sleepscience #brainfacts #productivity"
-  },
-  {
-   "id": "x1-slaap",
-   "due": "2026-12-04T14:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/extra-1/slaap/reel.mp4"
-   ],
-   "story": "posts/extra-1/slaap/reel.mp4",
-   "caption": "One sleepless night, and your brain's alarm gets louder.\n\nIn a UC Berkeley brain scan study, people who stayed awake for 35 hours showed over 60% more reaction in the amygdala, the brain's emotional center, when they saw upsetting images. A normal night of sleep kept it calm.\n\nSo if everything feels like a lot after a bad night, that's your brain, not you.\n\nHow many hours did you sleep last night? 🌙\n\nSource: Yoo et al., Current Biology, 2007\n\n#sleepscience #brainfacts #neuroscience #sleep #mentalhealthfacts"
-  },
-  {
-   "id": "w1-dag3",
-   "due": "2026-12-04T20:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-1/dag-3/1.jpg",
-    "posts/week-1/dag-3/2.jpg",
-    "posts/week-1/dag-3/3.jpg"
-   ],
-   "caption": "Myth vs. fact: the 10% brain idea.\n\nScientists call it \"100 percent a myth.\" You use all of your brain, and it burns about 20% of your energy to keep it all running.\n\nDid you believe this one? 👇\n\nSources: MIT McGovern Institute, 2024 · Raichle & Gusnard, PNAS, 2002\n\n#mythvsfact #brainfacts #neuroscience #brainmyths #science",
-   "story": "posts/week-1/dag-3/story.jpg"
-  },
-  {
-   "id": "x1-mix",
-   "due": "2026-12-05T03:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/extra-1/mix/reel.mp4"
-   ],
-   "story": "posts/extra-1/mix/reel.mp4",
-   "caption": "Learning something new? Mix it up.\n\nIn a UCLA study, people learned to recognize painters' styles better when paintings by different artists were mixed together, instead of shown one artist at a time. The surprise: most people thought grouping worked better. A 2014 replication found the same effect.\n\nTry it with languages, sports or exam prep: switch between topics instead of doing one block at a time.\n\nWhat are you learning right now? 🎨\n\nSource: Kornell & Bjork, Psychological Science, 2008\n\n#brainhack #learningtips #studytips #brainfacts #neuroscience"
-  },
-  {
-   "id": "w1-dag4",
-   "due": "2026-12-05T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-1/dag-4/1.jpg",
-    "posts/week-1/dag-4/2.jpg"
-   ],
-   "caption": "The \"happy chemical\" has a surprising home.\n\nScientists estimate that about 90% of your body's serotonin is made in your digestive tract, not in your brain. And certain gut bacteria help make it.\n\nSource: Yano et al., Cell, 2015 (via Caltech)\n\n#serotonin #guthealth #gutbrainaxis #bodyfacts #science",
-   "story": "posts/week-1/dag-4/story.jpg"
-  },
-  {
-   "id": "x1-water",
-   "due": "2026-12-06T02:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-1/water/1.jpg",
-    "posts/extra-1/water/2.jpg",
-    "posts/extra-1/water/3.jpg"
-   ],
-   "story": "posts/extra-1/water/story.jpg",
-   "caption": "Myth vs. fact: 8 glasses of water a day.\n\nA scientific review searched for the evidence behind \"8 glasses a day\" and found no studies supporting it for healthy adults. Drinks like coffee and tea can count toward your total, and your body is very good at keeping its water balance.\n\nDo you need more in hot weather or during hard exercise? Yes.\n\nDid you grow up with the 8-glasses rule? 💧\n\nSource: Valtin, American Journal of Physiology, 2002\n\n#mythvsfact #hydration #healthmyths #bodyfacts #sciencefacts"
-  },
-  {
-   "id": "x1-quiz",
-   "due": "2026-12-06T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-1/quiz/1.jpg",
-    "posts/extra-1/quiz/2.jpg",
-    "posts/extra-1/quiz/3.jpg"
-   ],
-   "story": "posts/extra-1/quiz/story.jpg",
-   "caption": "Stop rereading your notes. Quiz yourself instead.\n\nIn a study, students either reread a text or tested themselves on it. A week later, the students who tested themselves remembered more. The rereaders just felt more confident.\n\nHow to: read it once, close the book, write down what you remember, then check what you missed.\n\nSave this for your next exam or course. 📝\n\nSource: Roediger & Karpicke, Psychological Science, 2006\n\n#brainhack #studytips #learningtips #memory #brainfacts"
-  },
-  {
-   "id": "w1-dag5",
-   "due": "2026-12-07T02:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-1/dag-5/reel.mp4"
-   ],
-   "caption": "You've probably heard \"100 billion neurons.\"\n\nWhen scientists actually counted, they found about 86 billion in the adult brain.\n\nSource: Azevedo et al., Journal of Comparative Neurology, 2009\n\n#brainfacts #neurons #neuroscience #didyouknow #science",
-   "story": "posts/week-1/dag-5/reel.mp4"
-  },
-  {
-   "id": "x1-donker",
-   "due": "2026-12-07T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-1/donker/1-licht.jpg",
-    "posts/extra-1/donker/2.jpg",
-    "posts/extra-1/donker/3.jpg"
-   ],
-   "story": "posts/extra-1/donker/story.jpg",
-   "caption": "Myth vs. fact: reading in dim light ruins your eyes.\n\nAccording to a review in the BMJ, most eye doctors agree that reading in dim light can strain your eyes for a while, but it's unlikely to cause lasting damage to how your eyes work.\n\nTired eyes? Give them a break.\n\nWho always told you to turn on a light? 📖\n\nSource: Vreeman & Carroll, BMJ, 2007\n\n#mythvsfact #eyehealth #healthmyths #bodyfacts #sciencefacts"
-  },
-  {
-   "id": "w1-dag6",
-   "due": "2026-12-08T00:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-1/dag-6/1.jpg",
-    "posts/week-1/dag-6/2.jpg",
-    "posts/week-1/dag-6/3.jpg"
-   ],
-   "caption": "Myth vs. fact: sugar and hyper kids.\n\nA large review of studies found that sugar does not affect children's behavior or thinking. A small effect in some kids can't be fully ruled out.\n\nSurprised? 👇\n\nSource: Wolraich et al., JAMA, 1995\n\n#mythvsfact #parentingfacts #sugarmyth #brainfacts #science",
-   "story": "posts/week-1/dag-6/story.jpg"
-  },
-  {
-   "id": "w2-dag1",
-   "due": "2026-12-08T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-2/dag-1/1.jpg",
-    "posts/week-2/dag-1/2.jpg",
-    "posts/week-2/dag-1/3.jpg"
-   ],
-   "caption": "Feeling stressed? Try this simple brain hack.\n\nName the feeling. In a brain scan study, putting an emotion into words (like “angry”) lowered activity in the amygdala, your brain’s alarm center.\n\nNext time, try: “I feel anxious.” One word is a start.\n\nSave this for later 🤎\n\nSource: Lieberman et al., Psychological Science, 2007\n\n#brainhacks #emotions #stressrelief #neuroscience #mindset",
-   "story": "posts/week-2/dag-1/story.jpg"
-  },
-  {
-   "id": "w1-dag7",
-   "due": "2026-12-09T00:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-1/dag-7/reel.mp4"
-   ],
-   "caption": "Quick reminder: your brain hears from your gut all day long.\n\nMost signals in your vagus nerve travel up, from gut to brain.\n\nSource: Breit et al., Frontiers in Psychiatry, 2018\n\n#gutbrainaxis #vagusnerve #bodyfacts #brainfacts #neuroscience",
-   "story": "posts/week-1/dag-7/reel.mp4"
-  },
-  {
-   "id": "w2-dag3",
-   "due": "2026-12-09T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-2/dag-3/1.jpg",
-    "posts/week-2/dag-3/2.jpg",
-    "posts/week-2/dag-3/3.jpg"
-   ],
-   "caption": "Myth vs. fact: left-brained vs. right-brained.\n\nResearchers looked at brain scans of 1,011 people. They found no sign that people use one side of the brain more than the other overall. Your brain works as a team.\n\nWhich side did you think you were? 👇\n\nSource: Nielsen et al., PLOS ONE, 2013\n\n#mythvsfact #brainmyths #brainfacts #neuroscience #psychology",
-   "story": "posts/week-2/dag-3/story.jpg"
-  },
-  {
-   "id": "w2-dag2",
-   "due": "2026-12-10T02:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-2/dag-2/reel.mp4"
-   ],
-   "caption": "Stuck on a problem? Take it for a walk.\n\nIn Stanford studies, 81–100% of people came up with more creative ideas while walking than while sitting. Walking on a treadmill indoors worked too.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
-   "story": "posts/week-2/dag-2/reel.mp4"
-  },
-  {
-   "id": "w2-dag5",
-   "due": "2026-12-10T14:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-2/dag-5/reel.mp4"
-   ],
-   "caption": "Want a habit that sticks? Use an if-then plan.\n\n“If it’s 7 am, then I put on my shoes.” Across 94 studies, if-then plans helped people reach their goals.\n\nWhat’s your if-then? 👇\n\nSource: Gollwitzer & Sheeran, Advances in Experimental Social Psychology, 2006\n\n#brainhacks #habits #psychology #productivity #selfimprovement",
-   "story": "posts/week-2/dag-5/reel.mp4"
-  },
-  {
-   "id": "w2-dag4",
-   "due": "2026-12-11T02:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-2/dag-4/1.jpg",
-    "posts/week-2/dag-4/2.jpg",
-    "posts/week-2/dag-4/3.jpg"
-   ],
-   "caption": "A 5-minute breath that lifts your mood.\n\nThe cyclic sigh: breathe in through your nose, take a second short sip of air, then breathe out slowly through your mouth. Repeat for about 5 minutes.\n\nIn a one-month study of 111 people, this improved mood more than mindfulness meditation.\n\nSave this and try it today 🤎\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#brainhacks #breathwork #stressrelief #nervoussystem #science",
-   "story": "posts/week-2/dag-4/story.jpg"
-  },
-  {
-   "id": "x2-examen",
-   "due": "2026-12-11T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/examen/1.jpg",
-    "posts/extra-2/examen/2.jpg",
-    "posts/extra-2/examen/3.jpg"
-   ],
-   "story": "posts/extra-2/examen/story.jpg",
-   "caption": "Nervous before a test? Write it down first.\n\nIn a study published in Science, students did a short writing task right before an important exam: they wrote down their worries about the test. Their exam scores went up, most of all for students who often feel test anxiety.\n\nGetting the worry out of your head and onto paper seems to help.\n\nDo you get nervous before exams or big moments? 📝\n\nSave this for your next test, or send it to someone who has one coming up.\n\nSource: Ramirez & Beilock, Science, 2011\n\n#brainhack #testanxiety #studytips #psychology #brainfacts"
-  },
-  {
-   "id": "w2-dag6",
-   "due": "2026-12-12T03:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/week-2/dag-6/1.jpg",
-    "posts/week-2/dag-6/2.jpg",
-    "posts/week-2/dag-6/3.jpg"
-   ],
-   "caption": "Myth vs. fact: cracking your knuckles.\n\nIn a study of 215 people, hand arthritis showed up in 18% of knuckle crackers and 22% of non-crackers. No real difference.\n\nSend this to the person who always warns you 👇\n\nSource: deWeber et al., J Am Board Fam Med, 2011\n\n#mythvsfact #bodyfacts #knucklecracking #healthmyths #science",
-   "story": "posts/week-2/dag-6/story.jpg"
-  },
-  {
-   "id": "x2-bad",
-   "due": "2026-12-12T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/bad/1.jpg",
-    "posts/extra-2/bad/2.jpg",
-    "posts/extra-2/bad/3.jpg"
-   ],
-   "story": "posts/extra-2/bad/story.jpg",
-   "caption": "A warm bath can help you fall asleep faster. But timing matters.\n\nA review of 17 studies found that a warm shower or bath of 40–42.5 °C (104–108.5 °F), taken 1–2 hours before bedtime, helped people fall asleep faster. Even 10 minutes was enough. People also rated their sleep as better.\n\nWhy? Warm water sends more blood to your hands and feet. Your body then loses heat and your core temperature drops, which the researchers link to better sleep.\n\nBath person or shower person? 🛁\n\nSource: Haghayegh et al., Sleep Medicine Reviews, 2019\n\n#sleepscience #sleeptips #bodyfacts #eveningroutine #brainfacts"
-  },
-  {
-   "id": "w2-dag7",
-   "due": "2026-12-13T02:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/week-2/dag-7/reel.mp4"
-   ],
-   "caption": "Two breaths in. One long breath out.\n\nThe cyclic sigh, about 5 minutes a day, improved mood in a one-month study of 111 people.\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#breathwork #brainhacks #calm #nervoussystem #science",
-   "story": "posts/week-2/dag-7/reel.mp4"
-  },
-  {
-   "id": "x2-dankbaar",
-   "due": "2026-12-13T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/dankbaar/1.jpg",
-    "posts/extra-2/dankbaar/2.jpg",
-    "posts/extra-2/dankbaar/3.jpg"
-   ],
-   "story": "posts/extra-2/dankbaar/story.jpg",
-   "caption": "Count your blessings. Literally.\n\nIn 3 studies, researchers asked some people to list things they were grateful for. Others listed hassles or ordinary events. The gratitude groups did better on several measures of well-being. The clearest result: more positive feelings.\n\nThey tested it both daily and weekly.\n\nWhat is one thing you are grateful for today? Tell us below 👇\n\nSource: Emmons & McCullough, Journal of Personality and Social Psychology, 2003\n\n#gratitude #brainhack #wellbeing #psychology #brainfacts"
-  },
-  {
-   "id": "x2-scherm",
-   "due": "2026-12-14T02:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/extra-2/scherm/reel.mp4"
-   ],
-   "story": "posts/extra-2/scherm/reel.mp4",
-   "caption": "Reading on a screen before bed?\n\nHarvard researchers compared reading on a light-emitting e-reader with reading a printed book in the hours before bedtime. With the e-reader, people took longer to fall asleep, made less melatonin (a sleep hormone), had a later body clock and felt less alert the next morning.\n\nPaper book or screen at night? 📱📖\n\nSource: Chang et al., PNAS, 2015\n\n#sleepscience #screentime #melatonin #sleeptips #brainfacts"
-  },
-  {
-   "id": "x2-bewegen",
-   "due": "2026-12-14T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/bewegen/1.jpg",
-    "posts/extra-2/bewegen/2.jpg",
-    "posts/extra-2/bewegen/3.jpg"
-   ],
-   "story": "posts/extra-2/bewegen/story.jpg",
-   "caption": "Exercise can grow your memory center.\n\nIn a trial with 120 older adults, aerobic exercise made the hippocampus, a key brain area for memory, 2% bigger. That undid about 1 to 2 years of age-related shrinking. Their memory improved too. In the comparison group, the hippocampus kept shrinking.\n\nWhat is your favorite way to move? 🏃\n\nSource: Erickson et al., PNAS, 2011\n\n#brainhealth #exercise #memory #neuroscience #brainfacts"
-  },
-  {
-   "id": "x2-natuur",
-   "due": "2026-12-15T00:00:00Z",
-   "type": "reel",
-   "files": [
-    "posts/extra-2/natuur/reel.mp4"
-   ],
-   "story": "posts/extra-2/natuur/reel.mp4",
-   "caption": "Overthinking? Walk in nature.\n\nStanford researchers had people take a 90-minute walk, either in nature or in the city. After the nature walk, people dwelled less on negative thoughts, and activity dropped in a brain area linked to that kind of brooding. The city walk did not have this effect.\n\nWhere do you go to clear your head? 🍂\n\nSource: Bratman et al., PNAS, 2015\n\n#nature #mentalhealth #brainhack #overthinking #brainfacts"
-  },
-  {
-   "id": "x2-zelfpraat",
-   "due": "2026-12-15T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/zelfpraat/1.jpg",
-    "posts/extra-2/zelfpraat/2.jpg",
-    "posts/extra-2/zelfpraat/3.jpg"
-   ],
-   "story": "posts/extra-2/zelfpraat/story.jpg",
-   "caption": "Nervous? Talk to yourself by name.\n\nIn 7 studies with 585 people, those who used their own name or \"you\" instead of \"I\" while preparing for stressful tasks, like giving a speech, felt less distress and performed better. It helps you look at the situation with a bit more distance.\n\n\"I can't do this\" becomes \"Sam, you've prepared for this.\"\n\nWill you try it? 🗣️\n\nSource: Kross et al., Journal of Personality and Social Psychology, 2014\n\n#selftalk #brainhack #anxiety #psychology #brainfacts"
-  },
-  {
-   "id": "x2-spreiden",
-   "due": "2026-12-16T00:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/spreiden/1.jpg",
-    "posts/extra-2/spreiden/2.jpg",
-    "posts/extra-2/spreiden/3.jpg"
-   ],
-   "story": "posts/extra-2/spreiden/story.jpg",
-   "caption": "Don't cram. Space it out.\n\nA big review of 317 experiments compared learning in one go with learning spread over several sessions. Spacing helped memory. And the longer you need to remember something, the bigger the gaps between sessions can be.\n\nAre you a crammer or a spacer? ⏳\n\nSave this for your next study session.\n\nSource: Cepeda et al., Psychological Bulletin, 2006\n\n#studytips #learning #memory #brainhack #brainfacts"
-  },
-  {
-   "id": "x2-muziek",
-   "due": "2026-12-16T14:00:00Z",
-   "type": "carousel",
-   "files": [
-    "posts/extra-2/muziek/1.jpg",
-    "posts/extra-2/muziek/2.jpg",
-    "posts/extra-2/muziek/3.jpg"
-   ],
-   "story": "posts/extra-2/muziek/story.jpg",
-   "caption": "Why your favorite song feels so good.\n\nBrain scans showed that at the peak moment of music people love, the brain releases dopamine, the same reward chemical involved in rewards like food. Dopamine was also released while people were waiting for their favorite part, in a different brain area.\n\nSo the build-up counts too.\n\nWhich song gives you that feeling? 🎶\n\nSource: Salimpoor et al., Nature Neuroscience, 2011\n\n#music #dopamine #neuroscience #brainfacts #bodyandbrain"
-  }
- ]
+  "_uitleg": "Tijden in UTC. NL-tijd = UTC + 1 uur.",
+  "posts": [
+    {
+      "id": "w1-dag2",
+      "due": "2026-12-03T14:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-2/reel.mp4"
+      ],
+      "caption": "Small organ, big appetite.\n\nYour brain is about 2% of your body weight, but it uses about 20% of your energy. Every single day.\n\nSource: Raichle & Gusnard, PNAS, 2002\n\n#brainfacts #neuroscience #humanbody #didyouknow #science",
+      "story": "posts/week-1/dag-2/reel.mp4"
+    },
+    {
+      "id": "x1-dutje",
+      "due": "2026-12-03T20:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-1/dutje/1-licht.jpg",
+        "posts/extra-1/dutje/2.jpg",
+        "posts/extra-1/dutje/3.jpg"
+      ],
+      "story": "posts/extra-1/dutje/story.jpg",
+      "caption": "The best nap might be shorter than you think.\n\nIn a study of 24 people who had slept only about 5 hours, researchers tested naps of 5, 10, 20 and 30 minutes. The 10-minute nap gave an instant boost in alertness and focus, lasting up to 155 minutes. The 30-minute nap first left people groggy.\n\nTeam power nap or team no nap? \ud83d\ude34\n\nSave this for your next afternoon slump.\n\nSource: Brooks & Lack, Sleep, 2006\n\n#brainhack #powernap #sleepscience #brainfacts #productivity"
+    },
+    {
+      "id": "x1-slaap",
+      "due": "2026-12-04T14:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/extra-1/slaap/reel.mp4"
+      ],
+      "story": "posts/extra-1/slaap/reel.mp4",
+      "caption": "One sleepless night, and your brain's alarm gets louder.\n\nIn a UC Berkeley brain scan study, people who stayed awake for 35 hours showed over 60% more reaction in the amygdala, the brain's emotional center, when they saw upsetting images. A normal night of sleep kept it calm.\n\nSo if everything feels like a lot after a bad night, that's your brain, not you.\n\nHow many hours did you sleep last night? \ud83c\udf19\n\nSource: Yoo et al., Current Biology, 2007\n\n#sleepscience #brainfacts #neuroscience #sleep #mentalhealthfacts"
+    },
+    {
+      "id": "w1-dag3",
+      "due": "2026-12-04T20:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-3/1.jpg",
+        "posts/week-1/dag-3/2.jpg",
+        "posts/week-1/dag-3/3.jpg",
+        "posts/week-1/dag-3/4.jpg",
+        "posts/week-1/dag-3/5.jpg",
+        "posts/week-1/dag-3/6.jpg",
+        "posts/week-1/dag-3/7.jpg",
+        "posts/week-1/dag-3/8.jpg",
+        "posts/week-1/dag-3/9.jpg"
+      ],
+      "caption": "Myth vs. fact: the 10% brain idea.\n\nScientists call it \"100 percent a myth.\" You use all of your brain, and it burns about 20% of your energy to keep it all running.\n\nDid you believe this one? \ud83d\udc47\n\nSources: MIT McGovern Institute, 2024 \u00b7 Raichle & Gusnard, PNAS, 2002\n\n#mythvsfact #brainfacts #neuroscience #brainmyths #science",
+      "story": "posts/week-1/dag-3/story.jpg"
+    },
+    {
+      "id": "x1-mix",
+      "due": "2026-12-05T03:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/extra-1/mix/reel.mp4"
+      ],
+      "story": "posts/extra-1/mix/reel.mp4",
+      "caption": "Learning something new? Mix it up.\n\nIn a UCLA study, people learned to recognize painters' styles better when paintings by different artists were mixed together, instead of shown one artist at a time. The surprise: most people thought grouping worked better. A 2014 replication found the same effect.\n\nTry it with languages, sports or exam prep: switch between topics instead of doing one block at a time.\n\nWhat are you learning right now? \ud83c\udfa8\n\nSource: Kornell & Bjork, Psychological Science, 2008\n\n#brainhack #learningtips #studytips #brainfacts #neuroscience"
+    },
+    {
+      "id": "w1-dag4",
+      "due": "2026-12-05T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-4/1.jpg",
+        "posts/week-1/dag-4/2.jpg",
+        "posts/week-1/dag-4/3.jpg",
+        "posts/week-1/dag-4/4.jpg",
+        "posts/week-1/dag-4/5.jpg",
+        "posts/week-1/dag-4/6.jpg",
+        "posts/week-1/dag-4/7.jpg",
+        "posts/week-1/dag-4/8.jpg"
+      ],
+      "caption": "The \"happy chemical\" has a surprising home.\n\nScientists estimate that about 90% of your body's serotonin is made in your digestive tract, not in your brain. In a mouse study, certain gut bacteria helped make it.\n\nDid you know this one? \ud83d\udc47\n\nSource: Yano et al., Cell, 2015 (via Caltech)\n\n#serotonin #guthealth #gutbrainaxis #bodyfacts #science",
+      "story": "posts/week-1/dag-4/story.jpg"
+    },
+    {
+      "id": "x1-water",
+      "due": "2026-12-06T02:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-1/water/1.jpg",
+        "posts/extra-1/water/2.jpg",
+        "posts/extra-1/water/3.jpg",
+        "posts/extra-1/water/4.jpg",
+        "posts/extra-1/water/5.jpg",
+        "posts/extra-1/water/6.jpg",
+        "posts/extra-1/water/7.jpg",
+        "posts/extra-1/water/8.jpg"
+      ],
+      "story": "posts/extra-1/water/story.jpg",
+      "caption": "Myth vs. fact: 8 glasses of water a day.\n\nA scientific review searched for the evidence behind \"8 glasses a day\" and found no studies supporting it for healthy adults. Drinks like coffee and tea can count toward your total, and your body is very good at keeping its water balance.\n\nDo you need more in hot weather or during hard exercise? Yes.\n\nDid you grow up with the 8-glasses rule? \ud83d\udca7\n\nSource: Valtin, American Journal of Physiology, 2002\n\n#mythvsfact #hydration #healthmyths #bodyfacts #sciencefacts"
+    },
+    {
+      "id": "x1-quiz",
+      "due": "2026-12-06T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-1/quiz/1.jpg",
+        "posts/extra-1/quiz/2.jpg",
+        "posts/extra-1/quiz/3.jpg",
+        "posts/extra-1/quiz/4.jpg",
+        "posts/extra-1/quiz/5.jpg",
+        "posts/extra-1/quiz/6.jpg",
+        "posts/extra-1/quiz/7.jpg",
+        "posts/extra-1/quiz/8.jpg"
+      ],
+      "story": "posts/extra-1/quiz/story.jpg",
+      "caption": "The study habit that feels smart, but isn\u2019t.\n\nIn a study, students either reread a text or tested themselves on it. A week later, the students who tested themselves remembered more. The rereaders just felt more confident.\n\nHow to: read it once, close the book, write down what you remember, then check what you missed.\n\nDo you reread or quiz yourself? \ud83d\udc47 Save this for your next exam. \ud83d\udcdd\n\nSource: Roediger & Karpicke, Psychological Science, 2006\n\n#brainhack #studytips #learningtips #memory #brainfacts"
+    },
+    {
+      "id": "w1-dag5",
+      "due": "2026-12-07T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-5/reel.mp4"
+      ],
+      "caption": "You've probably heard \"100 billion neurons.\"\n\nWhen scientists actually counted, they found about 86 billion in the adult brain.\n\nSource: Azevedo et al., Journal of Comparative Neurology, 2009\n\n#brainfacts #neurons #neuroscience #didyouknow #science",
+      "story": "posts/week-1/dag-5/reel.mp4"
+    },
+    {
+      "id": "x1-donker",
+      "due": "2026-12-07T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-1/donker/1-licht.jpg",
+        "posts/extra-1/donker/2.jpg",
+        "posts/extra-1/donker/3.jpg"
+      ],
+      "story": "posts/extra-1/donker/story.jpg",
+      "caption": "Myth vs. fact: reading in dim light ruins your eyes.\n\nAccording to a review in the BMJ, most eye doctors agree that reading in dim light can strain your eyes for a while, but it's unlikely to cause lasting damage to how your eyes work.\n\nTired eyes? Give them a break.\n\nWho always told you to turn on a light? \ud83d\udcd6\n\nSource: Vreeman & Carroll, BMJ, 2007\n\n#mythvsfact #eyehealth #healthmyths #bodyfacts #sciencefacts"
+    },
+    {
+      "id": "w1-dag6",
+      "due": "2026-12-08T00:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-1/dag-6/1.jpg",
+        "posts/week-1/dag-6/2.jpg",
+        "posts/week-1/dag-6/3.jpg"
+      ],
+      "caption": "Myth vs. fact: sugar and hyper kids.\n\nA large review of studies found that sugar does not affect children's behavior or thinking. A small effect in some kids can't be fully ruled out.\n\nSurprised? \ud83d\udc47\n\nSource: Wolraich et al., JAMA, 1995\n\n#mythvsfact #parentingfacts #sugarmyth #brainfacts #science",
+      "story": "posts/week-1/dag-6/story.jpg"
+    },
+    {
+      "id": "w2-dag1",
+      "due": "2026-12-08T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-2/dag-1/1.jpg",
+        "posts/week-2/dag-1/2.jpg",
+        "posts/week-2/dag-1/3.jpg"
+      ],
+      "caption": "Feeling stressed? Try this simple brain hack.\n\nName the feeling. In a brain scan study, putting an emotion into words (like \u201cangry\u201d) lowered activity in the amygdala, your brain\u2019s alarm center.\n\nNext time, try: \u201cI feel anxious.\u201d One word is a start.\n\nSave this for later \ud83e\udd0e\n\nSource: Lieberman et al., Psychological Science, 2007\n\n#brainhacks #emotions #stressrelief #neuroscience #mindset",
+      "story": "posts/week-2/dag-1/story.jpg"
+    },
+    {
+      "id": "w1-dag7",
+      "due": "2026-12-09T00:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-1/dag-7/reel.mp4"
+      ],
+      "caption": "Quick reminder: your brain hears from your gut all day long.\n\nMost signals in your vagus nerve travel up, from gut to brain.\n\nSource: Breit et al., Frontiers in Psychiatry, 2018\n\n#gutbrainaxis #vagusnerve #bodyfacts #brainfacts #neuroscience",
+      "story": "posts/week-1/dag-7/reel.mp4"
+    },
+    {
+      "id": "w2-dag3",
+      "due": "2026-12-09T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-2/dag-3/1.jpg",
+        "posts/week-2/dag-3/2.jpg",
+        "posts/week-2/dag-3/3.jpg"
+      ],
+      "caption": "Myth vs. fact: left-brained vs. right-brained.\n\nResearchers looked at brain scans of 1,011 people. They found no sign that people use one side of the brain more than the other overall. Your brain works as a team.\n\nWhich side did you think you were? \ud83d\udc47\n\nSource: Nielsen et al., PLOS ONE, 2013\n\n#mythvsfact #brainmyths #brainfacts #neuroscience #psychology",
+      "story": "posts/week-2/dag-3/story.jpg"
+    },
+    {
+      "id": "w2-dag2",
+      "due": "2026-12-10T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-2/dag-2/reel.mp4"
+      ],
+      "caption": "Stuck on a problem? Take it for a walk.\n\nIn Stanford studies, 81\u2013100% of people came up with more creative ideas while walking than while sitting. Walking on a treadmill indoors worked too.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
+      "story": "posts/week-2/dag-2/reel.mp4"
+    },
+    {
+      "id": "w2-dag5",
+      "due": "2026-12-10T14:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-2/dag-5/reel.mp4"
+      ],
+      "caption": "Want a habit that sticks? Use an if-then plan.\n\n\u201cIf it\u2019s 7 am, then I put on my shoes.\u201d Across 94 studies, if-then plans helped people reach their goals.\n\nWhat\u2019s your if-then? \ud83d\udc47\n\nSource: Gollwitzer & Sheeran, Advances in Experimental Social Psychology, 2006\n\n#brainhacks #habits #psychology #productivity #selfimprovement",
+      "story": "posts/week-2/dag-5/reel.mp4"
+    },
+    {
+      "id": "w2-dag4",
+      "due": "2026-12-11T02:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-2/dag-4/1.jpg",
+        "posts/week-2/dag-4/2.jpg",
+        "posts/week-2/dag-4/3.jpg"
+      ],
+      "caption": "A 5-minute breath that lifts your mood.\n\nThe cyclic sigh: breathe in through your nose, take a second short sip of air, then breathe out slowly through your mouth. Repeat for about 5 minutes.\n\nIn a one-month study of 111 people, this improved mood more than mindfulness meditation.\n\nSave this and try it today \ud83e\udd0e\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#brainhacks #breathwork #stressrelief #nervoussystem #science",
+      "story": "posts/week-2/dag-4/story.jpg"
+    },
+    {
+      "id": "x2-examen",
+      "due": "2026-12-11T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/examen/1.jpg",
+        "posts/extra-2/examen/2.jpg",
+        "posts/extra-2/examen/3.jpg"
+      ],
+      "story": "posts/extra-2/examen/story.jpg",
+      "caption": "Nervous before a test? Write it down first.\n\nIn a study published in Science, students did a short writing task right before an important exam: they wrote down their worries about the test. Their exam scores went up, most of all for students who often feel test anxiety.\n\nGetting the worry out of your head and onto paper seems to help.\n\nDo you get nervous before exams or big moments? \ud83d\udcdd\n\nSave this for your next test, or send it to someone who has one coming up.\n\nSource: Ramirez & Beilock, Science, 2011\n\n#brainhack #testanxiety #studytips #psychology #brainfacts"
+    },
+    {
+      "id": "w2-dag6",
+      "due": "2026-12-12T03:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/week-2/dag-6/1.jpg",
+        "posts/week-2/dag-6/2.jpg",
+        "posts/week-2/dag-6/3.jpg"
+      ],
+      "caption": "Myth vs. fact: cracking your knuckles.\n\nIn a study of 215 people, hand arthritis showed up in 18% of knuckle crackers and 22% of non-crackers. No real difference.\n\nSend this to the person who always warns you \ud83d\udc47\n\nSource: deWeber et al., J Am Board Fam Med, 2011\n\n#mythvsfact #bodyfacts #knucklecracking #healthmyths #science",
+      "story": "posts/week-2/dag-6/story.jpg"
+    },
+    {
+      "id": "x2-bad",
+      "due": "2026-12-12T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/bad/1.jpg",
+        "posts/extra-2/bad/2.jpg",
+        "posts/extra-2/bad/3.jpg"
+      ],
+      "story": "posts/extra-2/bad/story.jpg",
+      "caption": "A warm bath can help you fall asleep faster. But timing matters.\n\nA review of 17 studies found that a warm shower or bath of 40\u201342.5 \u00b0C (104\u2013108.5 \u00b0F), taken 1\u20132 hours before bedtime, helped people fall asleep faster. Even 10 minutes was enough. People also rated their sleep as better.\n\nWhy? Warm water sends more blood to your hands and feet. Your body then loses heat and your core temperature drops, which the researchers link to better sleep.\n\nBath person or shower person? \ud83d\udec1\n\nSource: Haghayegh et al., Sleep Medicine Reviews, 2019\n\n#sleepscience #sleeptips #bodyfacts #eveningroutine #brainfacts"
+    },
+    {
+      "id": "w2-dag7",
+      "due": "2026-12-13T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-2/dag-7/reel.mp4"
+      ],
+      "caption": "Two breaths in. One long breath out.\n\nThe cyclic sigh, about 5 minutes a day, improved mood in a one-month study of 111 people.\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#breathwork #brainhacks #calm #nervoussystem #science",
+      "story": "posts/week-2/dag-7/reel.mp4"
+    },
+    {
+      "id": "x2-dankbaar",
+      "due": "2026-12-13T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/dankbaar/1.jpg",
+        "posts/extra-2/dankbaar/2.jpg",
+        "posts/extra-2/dankbaar/3.jpg"
+      ],
+      "story": "posts/extra-2/dankbaar/story.jpg",
+      "caption": "Count your blessings. Literally.\n\nIn 3 studies, researchers asked some people to list things they were grateful for. Others listed hassles or ordinary events. The gratitude groups did better on several measures of well-being. The clearest result: more positive feelings.\n\nThey tested it both daily and weekly.\n\nWhat is one thing you are grateful for today? Tell us below \ud83d\udc47\n\nSource: Emmons & McCullough, Journal of Personality and Social Psychology, 2003\n\n#gratitude #brainhack #wellbeing #psychology #brainfacts"
+    },
+    {
+      "id": "x2-scherm",
+      "due": "2026-12-14T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/extra-2/scherm/reel.mp4"
+      ],
+      "story": "posts/extra-2/scherm/reel.mp4",
+      "caption": "Reading on a screen before bed?\n\nHarvard researchers compared reading on a light-emitting e-reader with reading a printed book in the hours before bedtime. With the e-reader, people took longer to fall asleep, made less melatonin (a sleep hormone), had a later body clock and felt less alert the next morning.\n\nPaper book or screen at night? \ud83d\udcf1\ud83d\udcd6\n\nSource: Chang et al., PNAS, 2015\n\n#sleepscience #screentime #melatonin #sleeptips #brainfacts"
+    },
+    {
+      "id": "x2-bewegen",
+      "due": "2026-12-14T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/bewegen/1.jpg",
+        "posts/extra-2/bewegen/2.jpg",
+        "posts/extra-2/bewegen/3.jpg"
+      ],
+      "story": "posts/extra-2/bewegen/story.jpg",
+      "caption": "Exercise can grow your memory center.\n\nIn a trial with 120 older adults, aerobic exercise made the hippocampus, a key brain area for memory, 2% bigger. That undid about 1 to 2 years of age-related shrinking. Their memory improved too. In the comparison group, the hippocampus kept shrinking.\n\nWhat is your favorite way to move? \ud83c\udfc3\n\nSource: Erickson et al., PNAS, 2011\n\n#brainhealth #exercise #memory #neuroscience #brainfacts"
+    },
+    {
+      "id": "x2-natuur",
+      "due": "2026-12-15T00:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/extra-2/natuur/reel.mp4"
+      ],
+      "story": "posts/extra-2/natuur/reel.mp4",
+      "caption": "Overthinking? Walk in nature.\n\nStanford researchers had people take a 90-minute walk, either in nature or in the city. After the nature walk, people dwelled less on negative thoughts, and activity dropped in a brain area linked to that kind of brooding. The city walk did not have this effect.\n\nWhere do you go to clear your head? \ud83c\udf42\n\nSource: Bratman et al., PNAS, 2015\n\n#nature #mentalhealth #brainhack #overthinking #brainfacts"
+    },
+    {
+      "id": "x2-zelfpraat",
+      "due": "2026-12-15T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/zelfpraat/1.jpg",
+        "posts/extra-2/zelfpraat/2.jpg",
+        "posts/extra-2/zelfpraat/3.jpg"
+      ],
+      "story": "posts/extra-2/zelfpraat/story.jpg",
+      "caption": "Nervous? Talk to yourself by name.\n\nIn 7 studies with 585 people, those who used their own name or \"you\" instead of \"I\" while preparing for stressful tasks, like giving a speech, felt less distress and performed better. It helps you look at the situation with a bit more distance.\n\n\"I can't do this\" becomes \"Sam, you've prepared for this.\"\n\nWill you try it? \ud83d\udde3\ufe0f\n\nSource: Kross et al., Journal of Personality and Social Psychology, 2014\n\n#selftalk #brainhack #anxiety #psychology #brainfacts"
+    },
+    {
+      "id": "x2-spreiden",
+      "due": "2026-12-16T00:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/spreiden/1.jpg",
+        "posts/extra-2/spreiden/2.jpg",
+        "posts/extra-2/spreiden/3.jpg"
+      ],
+      "story": "posts/extra-2/spreiden/story.jpg",
+      "caption": "Don't cram. Space it out.\n\nA big review of 317 experiments compared learning in one go with learning spread over several sessions. Spacing helped memory. And the longer you need to remember something, the bigger the gaps between sessions can be.\n\nAre you a crammer or a spacer? \u23f3\n\nSave this for your next study session.\n\nSource: Cepeda et al., Psychological Bulletin, 2006\n\n#studytips #learning #memory #brainhack #brainfacts"
+    },
+    {
+      "id": "x2-muziek",
+      "due": "2026-12-16T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/muziek/1.jpg",
+        "posts/extra-2/muziek/2.jpg",
+        "posts/extra-2/muziek/3.jpg"
+      ],
+      "story": "posts/extra-2/muziek/story.jpg",
+      "caption": "Why your favorite song feels so good.\n\nBrain scans showed that at the peak moment of music people love, the brain releases dopamine, the same reward chemical involved in rewards like food. Dopamine was also released while people were waiting for their favorite part, in a different brain area.\n\nSo the build-up counts too.\n\nWhich song gives you that feeling? \ud83c\udfb6\n\nSource: Salimpoor et al., Nature Neuroscience, 2011\n\n#music #dopamine #neuroscience #brainfacts #bodyandbrain"
+    }
+  ]
 }
