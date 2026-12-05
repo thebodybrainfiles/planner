@@ -54,5 +54,13 @@
   "x1-water-story": {
     "buffer_id": "6b12e65e1417299ecc04eb62",
     "due": "2026-12-06T02:20:00.000Z"
+  },
+  "x1-quiz": {
+    "buffer_id": "6b138f6feaa13026b63a39f7",
+    "due": "2026-12-06T14:00:00.000Z"
+  },
+  "x1-quiz-story": {
+    "buffer_id": "6b138f6feaa13026b63a3a3c",
+    "due": "2026-12-06T14:20:00.000Z"
   }
 }
