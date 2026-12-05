@@ -62,5 +62,13 @@
   "x1-quiz": {
     "buffer_id": "6b13bc6c791eaf0af2604bf6",
     "due": "2026-12-06T14:00:00.000Z"
+  },
+  "w1-dag5": {
+    "buffer_id": "6b1433d86eec0b01ffb0deea",
+    "due": "2026-12-07T02:00:00.000Z"
+  },
+  "w1-dag5-story": {
+    "buffer_id": "6b1433d9a0f36ef161f05b32",
+    "due": "2026-12-07T02:20:00.000Z"
   }
 }
