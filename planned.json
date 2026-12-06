@@ -78,5 +78,13 @@
   "x1-donker-story": {
     "buffer_id": "6b14def0b4760ec00e431dc3",
     "due": "2026-12-07T14:20:00.000Z"
+  },
+  "w1-dag6": {
+    "buffer_id": "6b155e19b4760ec00e7f8101",
+    "due": "2026-12-08T00:00:00.000Z"
+  },
+  "w1-dag6-story": {
+    "buffer_id": "6b155e198f3fff7d72f4fc3a",
+    "due": "2026-12-08T00:20:00.000Z"
   }
 }
