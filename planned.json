@@ -86,5 +86,13 @@
   "w1-dag6-story": {
     "buffer_id": "6b155e198f3fff7d72f4fc3a",
     "due": "2026-12-08T00:20:00.000Z"
+  },
+  "w2-dag1": {
+    "buffer_id": "6b16351d1a952c2c384cf5ae",
+    "due": "2026-12-08T14:00:00.000Z"
+  },
+  "w2-dag1-story": {
+    "buffer_id": "6b16351ec54b0ff2c984033f",
+    "due": "2026-12-08T14:20:00.000Z"
   }
 }
