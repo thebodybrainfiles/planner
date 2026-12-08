@@ -139,6 +139,11 @@ def main():
     if os.environ.get("INTROSPECT"):
         introspect(); return
     schedule = json.load(open("schedule.json"))
+    # Elke reel krijgt muziek: eigen 'music' of anders 'default_music' uit schedule.json.
+    if schedule.get("default_music"):
+        for p in schedule["posts"]:
+            if p.get("type") == "reel" and not p.get("music"):
+                p["music"] = schedule["default_music"]
     now = datetime.now(timezone.utc)
     planned = json.load(open("planned.json")) if os.path.exists("planned.json") else {}
     only = os.environ.get("ONLY", "").strip()
