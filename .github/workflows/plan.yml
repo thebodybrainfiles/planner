@@ -30,10 +30,14 @@ jobs:
           ONLY: ${{ github.event.inputs.only }}
           INTROSPECT: ${{ github.event.inputs.introspect }}
         run: python plan.py
+      - name: Voorbeeldplaatjes voor de maandplanner
+        if: always()
+        continue-on-error: true
+        run: python thumbs.py
       - name: Bijhouden wat ingepland is
         if: always()
         run: |
           git config user.name "planner-bot"
           git config user.email "planner-bot@users.noreply.github.com"
-          git add planned.json audio-trending.json 2>/dev/null || git add planned.json
+          for f in planned.json status.json thumbs audio-trending.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || (git commit -m "Ingepland bijgewerkt" && (git push || (git pull --rebase && git push)))
