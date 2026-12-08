@@ -182,6 +182,23 @@
       "story": "posts/week-2/dag-1/story.jpg"
     },
     {
+      "id": "w2-dag2",
+      "due": "2026-12-09T00:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-2/dag-2/reel-v17.mp4"
+      ],
+      "caption": "You\u2019ve stared at the same problem for an hour. Get up and walk.\n\nIn studies at Stanford, 81\u2013100% of people came up with more creative ideas while walking than while sitting. Even walking on a treadmill indoors worked.\n\nTry this: next time you\u2019re stuck, get up and walk for a bit. Then think again.\n\nSend this to the friend who\u2019s stuck on something.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
+      "story": "posts/week-2/dag-2/reel-v17.mp4",
+      "music": {
+        "audioId": "3629624960687524",
+        "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
+        "duration": 58699,
+        "type": "originalSound",
+        "creatorUsername": "andreavanzo_composer"
+      }
+    },
+    {
       "id": "w2-dag3",
       "due": "2026-12-09T14:00:00Z",
       "type": "carousel",
@@ -199,25 +216,8 @@
       "story": "posts/week-2/dag-3/story-v17.jpg"
     },
     {
-      "id": "w2-dag2",
-      "due": "2026-12-10T02:00:00Z",
-      "type": "reel",
-      "files": [
-        "posts/week-2/dag-2/reel-v17.mp4"
-      ],
-      "caption": "You\u2019ve stared at the same problem for an hour. Get up and walk.\n\nIn studies at Stanford, 81\u2013100% of people came up with more creative ideas while walking than while sitting. Even walking on a treadmill indoors worked.\n\nTry this: next time you\u2019re stuck, get up and walk for a bit. Then think again.\n\nSend this to the friend who\u2019s stuck on something.\n\nSource: Oppezzo & Schwartz, Journal of Experimental Psychology, 2014\n\n#brainhacks #creativity #walking #neuroscience #productivity",
-      "story": "posts/week-2/dag-2/reel-v17.mp4",
-      "music": {
-        "audioId": "3629624960687524",
-        "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
-        "duration": 58699,
-        "type": "originalSound",
-        "creatorUsername": "andreavanzo_composer"
-      }
-    },
-    {
       "id": "w2-dag5",
-      "due": "2026-12-10T14:00:00Z",
+      "due": "2026-12-10T02:00:00Z",
       "type": "reel",
       "files": [
         "posts/week-2/dag-5/reel-v17.mp4"
@@ -233,25 +233,8 @@
       }
     },
     {
-      "id": "w2-dag4",
-      "due": "2026-12-11T02:00:00Z",
-      "type": "carousel",
-      "files": [
-        "posts/week-2/dag-4/1-v17.jpg",
-        "posts/week-2/dag-4/2-v17.jpg",
-        "posts/week-2/dag-4/3.jpg",
-        "posts/week-2/dag-4/4.jpg",
-        "posts/week-2/dag-4/5.jpg",
-        "posts/week-2/dag-4/6.jpg",
-        "posts/week-2/dag-4/7.jpg",
-        "posts/week-2/dag-4/8.jpg"
-      ],
-      "caption": "You tried \u201cjust breathe.\u201d You\u2019re still tense.\n\nThe cyclic sigh: breathe in through your nose, take a second short sip of air, then breathe out slowly through your mouth. Repeat for about 5 minutes.\n\nIn a one-month study of 111 people, this improved mood more than mindfulness meditation.\n\nComment BRAIN and I'll send you my free guide: 7 science-backed brain hacks, from morning to bedtime.\n\nSave this and try it today \ud83e\udd0e\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#brainhacks #breathwork #stressrelief #nervoussystem #science",
-      "story": "posts/week-2/dag-4/story-v17.jpg"
-    },
-    {
       "id": "x2-examen",
-      "due": "2026-12-11T14:00:00Z",
+      "due": "2026-12-10T14:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/examen/1-v17.jpg",
@@ -265,6 +248,40 @@
       ],
       "story": "posts/extra-2/examen/story-v17.jpg",
       "caption": "You studied for weeks. Then, at the test, your mind went blank.\n\nIn a study published in Science, students did a short writing task right before an important exam: they wrote down their worries about the test. Their exam scores went up, most of all for students who often feel test anxiety.\n\nGetting the worry out of your head and onto paper seems to help.\n\nDo you get nervous before exams or big moments? \ud83d\udcdd\n\nSave this for your next test, or send it to someone who has one coming up.\n\nSend this to the friend with an exam coming up.\n\nSource: Ramirez & Beilock, Science, 2011\n\n#brainhack #testanxiety #studytips #psychology #brainfacts"
+    },
+    {
+      "id": "w2-dag7",
+      "due": "2026-12-11T02:00:00Z",
+      "type": "reel",
+      "files": [
+        "posts/week-2/dag-7/reel-v17.mp4"
+      ],
+      "caption": "You feel tense and can\u2019t switch off. Breathe along for 30 seconds.\n\nThis is called the cyclic sigh. In a one-month study with 111 people, doing it 5 minutes a day lifted mood more than meditation.\n\nTry this:\n1. Breathe in through your nose.\n2. Take a second short breath in on top.\n3. Breathe out slowly through your mouth.\nDo this for about 5 minutes.\n\nSend this to the friend who needs a breather.\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#breathwork #brainhacks #calm #nervoussystem #science",
+      "story": "posts/week-2/dag-7/reel-v17.mp4",
+      "music": {
+        "audioId": "3629624960687524",
+        "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
+        "duration": 58699,
+        "type": "originalSound",
+        "creatorUsername": "andreavanzo_composer"
+      }
+    },
+    {
+      "id": "x2-bad",
+      "due": "2026-12-11T14:00:00Z",
+      "type": "carousel",
+      "files": [
+        "posts/extra-2/bad/1-v17.jpg",
+        "posts/extra-2/bad/2-v17.jpg",
+        "posts/extra-2/bad/3.jpg",
+        "posts/extra-2/bad/4.jpg",
+        "posts/extra-2/bad/5.jpg",
+        "posts/extra-2/bad/6.jpg",
+        "posts/extra-2/bad/7.jpg",
+        "posts/extra-2/bad/8.jpg"
+      ],
+      "story": "posts/extra-2/bad/story-v17.jpg",
+      "caption": "You\u2019re tired, in bed, and still wide awake. A warm bath can help, but timing matters.\n\nA review of 17 studies found that a warm shower or bath of 40\u201342.5 \u00b0C (104\u2013108.5 \u00b0F), taken 1\u20132 hours before bedtime, helped people fall asleep faster. Even 10 minutes was enough. People also rated their sleep as better.\n\nWhy? Warm water sends more blood to your hands and feet. Your body then loses heat and your core temperature drops, which the researchers link to better sleep.\n\nComment BRAIN and I'll send you my free guide: 7 science-backed brain hacks, from morning to bedtime.\n\nBath person or shower person? \ud83d\udec1\n\nSource: Haghayegh et al., Sleep Medicine Reviews, 2019\n\n#sleepscience #sleeptips #bodyfacts #eveningroutine #brainfacts"
     },
     {
       "id": "w2-dag6",
@@ -284,42 +301,8 @@
       "story": "posts/week-2/dag-6/story-v17.jpg"
     },
     {
-      "id": "x2-bad",
-      "due": "2026-12-12T14:00:00Z",
-      "type": "carousel",
-      "files": [
-        "posts/extra-2/bad/1-v17.jpg",
-        "posts/extra-2/bad/2-v17.jpg",
-        "posts/extra-2/bad/3.jpg",
-        "posts/extra-2/bad/4.jpg",
-        "posts/extra-2/bad/5.jpg",
-        "posts/extra-2/bad/6.jpg",
-        "posts/extra-2/bad/7.jpg",
-        "posts/extra-2/bad/8.jpg"
-      ],
-      "story": "posts/extra-2/bad/story-v17.jpg",
-      "caption": "You\u2019re tired, in bed, and still wide awake. A warm bath can help, but timing matters.\n\nA review of 17 studies found that a warm shower or bath of 40\u201342.5 \u00b0C (104\u2013108.5 \u00b0F), taken 1\u20132 hours before bedtime, helped people fall asleep faster. Even 10 minutes was enough. People also rated their sleep as better.\n\nWhy? Warm water sends more blood to your hands and feet. Your body then loses heat and your core temperature drops, which the researchers link to better sleep.\n\nComment BRAIN and I'll send you my free guide: 7 science-backed brain hacks, from morning to bedtime.\n\nBath person or shower person? \ud83d\udec1\n\nSource: Haghayegh et al., Sleep Medicine Reviews, 2019\n\n#sleepscience #sleeptips #bodyfacts #eveningroutine #brainfacts"
-    },
-    {
-      "id": "w2-dag7",
-      "due": "2026-12-13T02:00:00Z",
-      "type": "reel",
-      "files": [
-        "posts/week-2/dag-7/reel-v17.mp4"
-      ],
-      "caption": "You feel tense and can\u2019t switch off. Breathe along for 30 seconds.\n\nThis is called the cyclic sigh. In a one-month study with 111 people, doing it 5 minutes a day lifted mood more than meditation.\n\nTry this:\n1. Breathe in through your nose.\n2. Take a second short breath in on top.\n3. Breathe out slowly through your mouth.\nDo this for about 5 minutes.\n\nSend this to the friend who needs a breather.\n\nSource: Balban et al., Cell Reports Medicine, 2023\n\n#breathwork #brainhacks #calm #nervoussystem #science",
-      "story": "posts/week-2/dag-7/reel-v17.mp4",
-      "music": {
-        "audioId": "3629624960687524",
-        "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
-        "duration": 58699,
-        "type": "originalSound",
-        "creatorUsername": "andreavanzo_composer"
-      }
-    },
-    {
       "id": "x2-dankbaar",
-      "due": "2026-12-13T14:00:00Z",
+      "due": "2026-12-12T14:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/dankbaar/1-v17.jpg",
@@ -336,7 +319,7 @@
     },
     {
       "id": "x2-scherm",
-      "due": "2026-12-14T02:00:00Z",
+      "due": "2026-12-13T02:00:00Z",
       "type": "reel",
       "files": [
         "posts/extra-2/scherm/reel-v17.mp4"
@@ -353,7 +336,7 @@
     },
     {
       "id": "x2-bewegen",
-      "due": "2026-12-14T14:00:00Z",
+      "due": "2026-12-13T14:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/bewegen/1-v17.jpg",
@@ -371,7 +354,7 @@
     },
     {
       "id": "x2-natuur",
-      "due": "2026-12-15T00:00:00Z",
+      "due": "2026-12-14T02:00:00Z",
       "type": "reel",
       "files": [
         "posts/extra-2/natuur/reel-v17-voice.mp4"
@@ -390,7 +373,7 @@
     },
     {
       "id": "x2-zelfpraat",
-      "due": "2026-12-15T14:00:00Z",
+      "due": "2026-12-14T14:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/zelfpraat/1-v17.jpg",
@@ -408,7 +391,7 @@
     },
     {
       "id": "x2-spreiden",
-      "due": "2026-12-16T00:00:00Z",
+      "due": "2026-12-15T00:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/spreiden/1-v17.jpg",
@@ -425,7 +408,7 @@
     },
     {
       "id": "x2-muziek",
-      "due": "2026-12-16T14:00:00Z",
+      "due": "2026-12-15T14:00:00Z",
       "type": "carousel",
       "files": [
         "posts/extra-2/muziek/1-v17.jpg",
