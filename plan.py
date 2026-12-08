@@ -88,6 +88,33 @@ def audio_info():
         print("CATALOG-FOUT", ex)
     json.dump(out, open("audio-trending.json", "w"), indent=2)
 
+_CATALOG = None
+def trending_audio(ch):
+    global _CATALOG
+    if _CATALOG is None:
+        r = gql("""query($i: InstagramAudioCatalogInput!){ instagramAudioCatalog(input:$i){ __typename
+            ... on InstagramAudioCatalogSuccess { audio { id title displayArtist creatorUsername duration type } }
+            ... on ChannelRefreshRequired { message } } }""", {"i": {"channelId": ch}})["instagramAudioCatalog"]
+        _CATALOG = r.get("audio") or []
+        if not _CATALOG:
+            print("MUZIEK: geen trending lijst:", r)
+    return _CATALOG
+
+def music_input(p, ch):
+    """'music' in schedule.json: een vast nummer (dict met audioId/title/duration/type) of "trending" (eerste trending nummer)."""
+    m = p.get("music")
+    if not m:
+        return None
+    if m == "trending":
+        lst = [a for a in trending_audio(ch) if a["type"] == "music"] or trending_audio(ch)
+        if not lst:
+            return None
+        a = lst[0]
+        m = {"audioId": a["id"], "title": a["title"], "duration": a["duration"], "type": a["type"],
+             "displayArtist": a.get("displayArtist"), "creatorUsername": a.get("creatorUsername")}
+    inp = {k: m[k] for k in ["audioId", "title", "duration", "type", "displayArtist", "creatorUsername", "audioVolume", "videoVolume"] if m.get(k) is not None}
+    return inp
+
 def status():
     """Toon recente posts in Buffer met status sent/error (controle)."""
     ch, _ = instagram_channel()
@@ -125,7 +152,14 @@ def main():
             del planned[pid]
     # Is de tijd van een al ingeplande post veranderd? Dan opnieuw inplannen.
     wanted = {p["id"]: parse(p["due"]) for p in expand(schedule["posts"])}
+    wanted_music = {p["id"]: (p.get("music") or {}).get("audioId") if isinstance(p.get("music"), dict) else p.get("music") for p in schedule["posts"]}
     for pid, info in list(planned.items()):
+        if pid in wanted_music and wanted_music[pid] and info.get("music") != wanted_music[pid] and parse(info["due"]) > now + timedelta(minutes=10):
+            r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+                    {"input": {"id": info["buffer_id"]}})
+            print(f"NIEUWE MUZIEK {pid}: {r['deletePost']['__typename']}")
+            del planned[pid]
+            continue
         if pid in wanted and parse(info["due"]) != wanted[pid] and parse(info["due"]) > now + timedelta(minutes=10):
             r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
                     {"input": {"id": info["buffer_id"]}})
@@ -168,9 +202,15 @@ def main():
             "assets": assets,
             "metadata": {"instagram": {"type": kind, "shouldShareToFeed": kind != "story"}},
         }
+        audio = music_input(p, channel_id) if kind == "reel" else None
+        if audio:
+            inp["metadata"]["instagram"]["audio"] = audio
+            print(f"MUZIEK {p['id']}: {audio['title']}")
         res = gql(MUTATION, {"input": inp})["createPost"]
         if "post" in res:
             planned[p["id"]] = {"buffer_id": res["post"]["id"], "due": res["post"]["dueAt"]}
+            if audio:
+                planned[p["id"]]["music"] = p["music"]["audioId"] if isinstance(p.get("music"), dict) else p.get("music")
             print(f"OK  {p['id']} -> {res['post']['dueAt']}")
         else:
             print(f"FOUT {p['id']}: {res.get('message')}")

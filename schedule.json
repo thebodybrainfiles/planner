@@ -182,7 +182,14 @@
         "posts/week-1/dag-7/reel.mp4"
       ],
       "caption": "Your belly talks to your brain all day long.\n\nA long nerve, the vagus nerve, connects your gut and your brain. Most of the messages in it go up: from your belly to your brain. Not the other way around.\n\nDid you know your gut had that much to say? \ud83d\udc47\n\nSource: Breit et al., Frontiers in Psychiatry, 2018\n\n#gutbrainaxis #vagusnerve #bodyfacts #brainfacts #neuroscience",
-      "story": "posts/week-1/dag-7/reel.mp4"
+      "story": "posts/week-1/dag-7/reel.mp4",
+      "music": {
+        "audioId": "3629624960687524",
+        "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
+        "duration": 58699,
+        "type": "originalSound",
+        "creatorUsername": "andreavanzo_composer"
+      }
     },
     {
       "id": "w2-dag3",
