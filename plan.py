@@ -131,6 +131,36 @@ def status():
         except SystemExit as ex:
             print("STATUS-FOUT", st, ex)
 
+def write_status(channel_id, planned):
+    """Schrijf status.json voor de live maandplanner: per post of hij online staat of mislukt is.
+    Een fout hier laat de planner nooit falen."""
+    try:
+        old = json.load(open("status.json")) if os.path.exists("status.json") else {}
+    except Exception:
+        old = {}
+    posts = old.get("posts", {})
+    try:
+        names = [f["name"] for f in gql('query{ __type(name:"Post"){ fields { name } } }')["__type"]["fields"]]
+        extra = " ".join(n for n in ["sentAt", "externalLink"] if n in names)
+        by_buffer = {v["buffer_id"]: pid for pid, v in planned.items()}
+        for st, label in [("sent", "online"), ("error", "mislukt")]:
+            r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:100, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
+                    {"o": ORG_ID, "c": [channel_id]})
+            for e in r["posts"]["edges"]:
+                n = e["node"]
+                pid = by_buffer.get(n["id"])
+                if not pid:
+                    continue
+                posts[pid] = {"status": label, "buffer_id": n["id"]}
+                for k in ["sentAt", "externalLink"]:
+                    if n.get(k):
+                        posts[pid][k] = n[k]
+    except BaseException as ex:  # ook SystemExit van gql()
+        print("STATUS-FOUT (niet erg):", ex)
+    old["posts"] = posts
+    old["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    json.dump(old, open("status.json", "w"), indent=2, sort_keys=True)
+
 def main():
     if os.environ.get("INTROSPECT") == "audio":
         audio_info(); return
@@ -222,6 +252,7 @@ def main():
             if p["type"] != "story":   # een mislukt verhaal laat de rest niet falen
                 failed = True
     json.dump(planned, open("planned.json", "w"), indent=2)
+    write_status(channel_id, planned)
     if failed:
         sys.exit(1)
 

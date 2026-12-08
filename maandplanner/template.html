@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maandplanner december</title>
+<meta name="claude:search" content="Maandplanner voor een Instagram-account: per dag de geplande reels en carrousels met tijd, hook, voorbeeldplaatje en status. Bovenaan de eerstvolgende posts, daaronder een maandkalender. Rustige bruin- en cremetinten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a calm planning wall for one person
+   IDEA a printed monthly wall planner in the account's own brown/cream house style, always up to date
+   PICTURE the next posts as big covers, then the month grid with every slot
+   COLOUR cream ground, espresso ink, green = online, amber = klaar in Buffer, red = mislukt
+   TYPE Inter 800 + Inter; LAYOUT title + counts, "komt eraan" strip, month grid; phone: day list */
+:root{color-scheme:light dark;--bg:light-dark(#EFE6D8,#1E1510);--card:light-dark(#F8F2E9,#2B1F17);--ink:light-dark(#2F2219,#EFE6D8);--mute:light-dark(#76563C,#C8B297);--line:light-dark(#D9CBB6,#4E3727);--live:light-dark(#4F7A43,#8FC27E);--buf:light-dark(#B07A2A,#E0AE5C);--plan:light-dark(#8C7A66,#A8957F);--bad:light-dark(#B23A2A,#F08A78)}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding:clamp(20px,4vw,44px) max(4vw,16px);max-width:1400px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:20px;font-weight:800;margin:28px 0 12px}
+.lead{color:var(--mute);margin:0 0 20px}
+.lead b{color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.num b{display:block;font-size:30px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.num span{color:var(--mute);font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle;flex:none}
+.next{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.nc{flex:0 0 190px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.nc img,.nc .noimg{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--line)}
+.nc div{padding:10px 12px 12px;font-size:14px;line-height:1.35}
+.nc .when{font-weight:800;display:block}
+.nc .hk{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:28px 0 12px}
+.bar h2{margin:0;flex:1 1 auto}
+button.nav{font:inherit;font-weight:700;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:0 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--buf);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--mute);margin-bottom:12px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{font-size:13px;font-weight:700;color:var(--mute);padding:0 4px 2px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px;min-height:118px;display:flex;flex-direction:column;gap:6px}
+.day.blank{background:none;border:none}
+.day.past{opacity:.72}
+.day.today{outline:2px solid var(--ink)}
+.dn{font-weight:800;font-size:14px;display:flex;justify-content:space-between;gap:4px;align-items:baseline}
+.dn em{font-style:normal;font-weight:500;font-size:12px;color:var(--mute)}
+.slot{display:flex;gap:6px;align-items:flex-start;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;border-radius:6px}
+.slot img,.slot .noimg{width:42px;height:52px;object-fit:cover;border-radius:4px;flex:none;background:var(--line)}
+.slot div{font-size:12px;line-height:1.3}
+.slot .tm{font-weight:700;display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}.slot .tm b{white-space:nowrap;display:flex;align-items:center}
+.slot .tt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.free{font-size:12px;color:var(--buf);font-weight:700;margin-top:auto}
+.note{font-size:14px;color:var(--mute);margin-top:24px;max-width:70ch}
+.err{background:var(--card);border:1px solid var(--bad);border-radius:12px;padding:14px;color:var(--bad)}
+#dlg{position:fixed;inset:0;background:rgb(0 0 0/.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:5}
+#dlg.on{display:flex}
+.box{background:var(--card);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px;display:grid;grid-template-columns:140px 1fr;gap:16px}
+.box img{width:140px;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.box h3{margin:0 0 6px;font-size:18px}
+.box p{margin:4px 0;font-size:14px}
+.box pre{white-space:pre-wrap;font:14px/1.45 Inter,sans-serif;background:var(--bg);padding:10px;border-radius:8px;margin:10px 0 0;grid-column:1/-1}
+.box .x{grid-column:1/-1;justify-self:end}
+@media(max-width:760px){
+ .cal{grid-template-columns:minmax(0,1fr)}
+ .wd,.day.blank{display:none}
+ .day{min-height:0}
+ .day.past{display:none}
+ .slot img,.slot .noimg{width:52px;height:65px}
+ .slot div{font-size:14px}
+ .box{grid-template-columns:1fr}.box img{width:120px}
+}
+@media(prefers-reduced-motion:no-preference){.nc,.slot{transition:transform .15s}.nc:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<main class="band">
+<h1>Wat komt eraan</h1>
+<p class="lead" id="lead">Planning laden…</p>
+<div class="nums" id="nums"></div>
+<h2>Eerstvolgende posts</h2>
+<div class="next" id="next"></div>
+<div class="bar"><h2 id="mtitle">Maand</h2>
+<button class="nav" id="prev" aria-label="Vorige maand">←</button>
+<button class="nav" id="today">Deze maand</button>
+<button class="nav" id="nextm" aria-label="Volgende maand">→</button></div>
+<div class="legend">
+<span><i class="dot" style="background:var(--live)"></i>Online</span>
+<span><i class="dot" style="background:var(--buf)"></i>Klaar in Buffer</span>
+<span><i class="dot" style="background:var(--plan)"></i>Gepland (gaat 1,5 dag vooraf naar Buffer)</span>
+<span><i class="dot" style="background:var(--bad)"></i>Mislukt / niet geplaatst</span>
+</div>
+<div class="cal" id="cal"></div>
+<p class="note">Deze pagina wordt automatisch bijgewerkt met de echte planning en de status uit Buffer: elke 3 uur, en meteen na een wijziging in de planning. Alle tijden zijn Nederlandse tijd. Bij elke post komt 20 minuten later automatisch een verhaal.</p>
+</main>
+<div id="dlg" role="dialog" aria-modal="true"><div class="box" id="box"></div></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+{
+const TZ='Europe/Amsterdam';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dkey=d=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
+const hm=d=>new Intl.DateTimeFormat('nl-NL',{timeZone:TZ,hour:'2-digit',minute:'2-digit'}).format(d);
+const dayname=d=>new Intl.DateTimeFormat('nl-NL',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'}).format(d);
+const COL={online:'var(--live)',buffer:'var(--buf)',gepland:'var(--plan)',mislukt:'var(--bad)',weg:'var(--bad)',check:'var(--buf)'};
+const LBL={online:'Online',buffer:'Klaar in Buffer',gepland:'Gepland',mislukt:'Mislukt',weg:'Niet geplaatst',check:'Tijd voorbij, status volgt'};
+const KIND={reel:'Reel',carousel:'Carrousel',image:'Foto',story:'Verhaal'};
+let posts=[],updated=null,statusAt=null,view=null;
+function load(){
+ try{
+  const D=JSON.parse(document.getElementById('data').textContent);
+  const sch=D.schedule,pl=D.planned,st=D.status,th=D.thumbs;
+  const now=Date.now(),stp=(st&&st.posts)||{};
+  updated=new Date(D.built);statusAt=st&&st.updated?new Date(st.updated):null;
+  posts=sch.posts.map(p=>{
+   const due=new Date(p.due);let s;
+   if(stp[p.id])s=stp[p.id].status;
+   else if(due>now)s=(pl&&pl[p.id])?'buffer':'gepland';
+   else s=(pl&&pl[p.id])?'check':'weg';
+   const hook=(p.caption||'').split('\n')[0];
+   const img=th[p.id]||null;
+   const link=stp[p.id]&&stp[p.id].externalLink;
+   return{...p,due,s,hook,img,link:link&&/^https:\/\//.test(link)?link:null};
+  }).sort((a,b)=>a.due-b.due);
+  if(!view){const k=dkey(new Date());view=[+k.slice(0,4),+k.slice(5,7)]}
+  render();
+ }catch(e){document.getElementById('lead').innerHTML='<span class="err">De planning kon niet geladen worden ('+esc(e.message)+').</span>'}
+}
+const thumb=p=>p.img?`<img src="${esc(p.img)}" alt="" loading="lazy">`:'<span class="noimg"></span>';
+function render(){
+ const now=new Date(),todayK=dkey(now);
+ const fut=posts.filter(p=>p.due>now);
+ const lastK=posts.length?dkey(posts[posts.length-1].due):'-';
+ const c=s=>posts.filter(p=>p.s===s).length;
+ document.getElementById('lead').innerHTML=`Live planning van <b>@thebodybrainfiles</b>. Gevuld tot en met <b>${esc(posts.length?dayname(posts[posts.length-1].due):'-')}</b>.`+` Bijgewerkt: ${esc(dayname(updated))}, ${esc(hm(updated))}.`;
+ const nums=[...(c('online')||!c('check')?[[c('online'),'online']]:[]),...(c('check')?[[c('check'),'tijd voorbij, status volgt']]:[]),[c('buffer'),'klaar in Buffer'],[c('gepland'),'gepland, later naar Buffer'],[fut.filter(p=>p.type==='reel').length+' / '+fut.filter(p=>p.type!=='reel').length,'reels / carrousels nog te gaan']];
+ const bad=c('mislukt')+c('weg');if(bad)nums.push([bad,'mislukt of niet geplaatst']);
+ document.getElementById('nums').innerHTML=nums.map(([b,s])=>`<div class="num"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ document.getElementById('next').innerHTML=fut.slice(0,8).map(p=>`<button class="nc" data-id="${esc(p.id)}">${thumb(p)}<div><span class="when">${esc(dayname(p.due))} · ${esc(hm(p.due))}</span><span style="display:flex;align-items:center;font-size:13px;color:var(--mute)"><i class="dot" style="background:${COL[p.s]}"></i>${esc(KIND[p.type]||p.type)} · ${esc(LBL[p.s])}</span><span class="hk">${esc(p.hook)}</span></div></button>`).join('')||'<p class="lead">Er staat nog niets gepland.</p>';
+ const [y,m]=view;
+ document.getElementById('mtitle').textContent=new Intl.DateTimeFormat('nl-NL',{month:'long',year:'numeric'}).format(new Date(y,m-1,15));
+ const byDay={};posts.forEach(p=>(byDay[dkey(p.due)]??=[]).push(p));
+ const first=new Date(y,m-1,1),days=new Date(y,m,0).getDate(),off=(first.getDay()+6)%7;
+ let h=['ma','di','wo','do','vr','za','zo'].map(w=>`<div class="wd">${w}</div>`).join('')+'<div class="day blank"></div>'.repeat(off);
+ for(let d=1;d<=days;d++){
+  const k=`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`,ps=byDay[k]||[];
+  const past=k<todayK,isT=k===todayK;
+  const wd=new Intl.DateTimeFormat('nl-NL',{weekday:'long'}).format(new Date(y,m-1,d));
+  const freeN=!past?Math.max(0,2-ps.length):0;
+  h+=`<div class="day${past?' past':''}${isT?' today':''}${past&&!ps.length?' empty-past':''}"><div class="dn">${d}<em>${wd}${isT?' · vandaag':''}</em></div>`+
+   ps.map(p=>`<button class="slot" data-id="${esc(p.id)}">${thumb(p)}<div><span class="tm"><b><i class="dot" style="background:${COL[p.s]}"></i>${esc(hm(p.due))}</b> ${esc(KIND[p.type]||p.type)}</span><span class="tt">${esc(p.hook)}</span></div></button>`).join('')+
+   (freeN&&k>lastK?`<div class="free">Nog leeg</div>`:freeN?`<div class="free">Nog ${freeN} plek${freeN>1?'ken':''} vrij</div>`:'')+'</div>';
+ }
+ document.getElementById('cal').innerHTML=h;
+}
+function open(id){
+ const p=posts.find(x=>x.id===id);if(!p)return;
+ document.getElementById('box').innerHTML=`${p.img?`<img src="${esc(p.img)}" alt="">`:''}<div><h3>${esc(dayname(p.due))} · ${esc(hm(p.due))}</h3><p>${esc(KIND[p.type]||p.type)}${p.type==='carousel'?' · '+p.files.length+' slides':''}</p><p><i class="dot" style="background:${COL[p.s]}"></i>${esc(LBL[p.s])}</p>${p.link?`<p><a href="${esc(p.link)}">Bekijk op Instagram</a></p>`:''}<p style="color:var(--mute)">Code: ${esc(p.id)}</p></div><pre>${esc(p.caption)}</pre><button class="nav x" id="close">Sluiten</button>`;
+ document.getElementById('dlg').classList.add('on');document.getElementById('close').focus();
+}
+const shut=()=>document.getElementById('dlg').classList.remove('on');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)return open(b.dataset.id);if(e.target.id==='close'||e.target.id==='dlg')shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')shut();if(document.getElementById('dlg').classList.contains('on'))return;if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+function move(n){if(!view)return;let[y,m]=view;m+=n;if(m<1){m=12;y--}if(m>12){m=1;y++}view=[y,m];render()}
+document.getElementById('prev').onclick=()=>move(-1);
+document.getElementById('nextm').onclick=()=>move(1);
+document.getElementById('today').onclick=()=>{view=null;const k=dkey(new Date());view=[+k.slice(0,4),+k.slice(5,7)];render()};
+load();
+}
+</script>
+</body>
+</html>
