@@ -69,6 +69,25 @@ def introspect():
         r = gql('query($n:String!){ __type(name:$n){ name kind inputFields { name type { name kind ofType { name } } } } }', {"n": t})
         print("TYPE", t, r)
 
+def audio_info():
+    """Toon het schema voor Instagram-muziek en de trending lijst (schrijft audio-trending.json)."""
+    for t in ["TrendingInstagramAudioInput", "InstagramAudioCatalogInput", "InstagramAudioCatalogType",
+              "InstagramAudioType", "InstagramAudioSelectionInput", "SearchInstagramAudioPayload",
+              "InstagramAudioCatalogPayload", "InstagramTrialReelGraduationStrategy"]:
+        r = gql('query($n:String!){ __type(name:$n){ name kind enumValues { name } possibleTypes { name } inputFields { name type { name kind ofType { name kind ofType { name } } } } } }', {"n": t})
+        print("TYPE", t, json.dumps(r))
+    ch, _ = instagram_channel()
+    out = {}
+    try:
+        r = gql("""query($i: InstagramAudioCatalogInput!){ instagramAudioCatalog(input:$i){ __typename
+            ... on InstagramAudioCatalogSuccess { failedAudioTypes audio { id title displayArtist creatorUsername duration type previewUrl } }
+            ... on ChannelRefreshRequired { message } } }""", {"i": {"channelId": ch}})
+        out["catalog"] = r["instagramAudioCatalog"]
+        print("CATALOG", json.dumps(r)[:3000])
+    except SystemExit as ex:
+        print("CATALOG-FOUT", ex)
+    json.dump(out, open("audio-trending.json", "w"), indent=2)
+
 def status():
     """Toon recente posts in Buffer met status sent/error (controle)."""
     ch, _ = instagram_channel()
@@ -86,6 +105,8 @@ def status():
             print("STATUS-FOUT", st, ex)
 
 def main():
+    if os.environ.get("INTROSPECT") == "audio":
+        audio_info(); return
     if os.environ.get("INTROSPECT") == "status":
         status(); return
     if os.environ.get("INTROSPECT"):
