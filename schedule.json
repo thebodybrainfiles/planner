@@ -391,16 +391,18 @@
       "due": "2026-12-15T00:00:00Z",
       "type": "reel",
       "files": [
-        "posts/extra-2/natuur/reel-v17.mp4"
+        "posts/extra-2/natuur/reel-v17-voice.mp4"
       ],
-      "story": "posts/extra-2/natuur/reel-v17.mp4",
+      "story": "posts/extra-2/natuur/reel-v17-voice.mp4",
       "caption": "Your thoughts keep looping on the same worry. Try this.\n\nStanford researchers had people take a 90-minute walk, in nature or in a busy city. After the nature walk, people kept going over bad thoughts less. The city walk did not have this effect.\n\nTry this: when your head is full, go for a walk in a park, a forest or along water.\n\nWhere do you go to clear your head? \ud83c\udf42\n\nSend this to someone who overthinks.\n\nSource: Bratman et al., PNAS, 2015\n\n#nature #mentalhealth #brainhack #overthinking #brainfacts",
       "music": {
         "audioId": "3629624960687524",
         "title": "Soulmate x Am\u00e9lie x Interstellar x Passacaglia",
         "duration": 58699,
         "type": "originalSound",
-        "creatorUsername": "andreavanzo_composer"
+        "creatorUsername": "andreavanzo_composer",
+        "audioVolume": 20,
+        "videoVolume": 100
       }
     },
     {
