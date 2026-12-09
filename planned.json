@@ -128,5 +128,14 @@
   "x2-examen-story": {
     "buffer_id": "6b18dbb8ee4647a4ea5a3451",
     "due": "2026-12-10T14:20:00.000Z"
+  },
+  "w2-dag7": {
+    "buffer_id": "6b19879bfcd5fad71f16bd03",
+    "due": "2026-12-11T02:00:00.000Z",
+    "music": "3629624960687524"
+  },
+  "w2-dag7-story": {
+    "buffer_id": "6b19879b9b9930a705e68da4",
+    "due": "2026-12-11T02:20:00.000Z"
   }
 }
