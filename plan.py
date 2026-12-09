@@ -135,7 +135,7 @@ def status():
             r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:20, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
                     {"o": ORG_ID, "c": [ch]})
             for e in r["posts"]["edges"]:
-                print("STATUS", st, json.dumps(e["node"])[:300])
+                n = e["node"]; t = n.pop("text", "") or ""; n["text"] = t[:60]; print("STATUS", st, json.dumps(n)[:900])
         except SystemExit as ex:
             print("STATUS-FOUT", st, ex)
 
