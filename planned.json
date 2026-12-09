@@ -120,5 +120,13 @@
   "w2-dag5-story": {
     "buffer_id": "6b182c3d289924e323762a8f",
     "due": "2026-12-10T02:20:00.000Z"
+  },
+  "x2-examen": {
+    "buffer_id": "6b18dbb803621d50716a00da",
+    "due": "2026-12-10T14:00:00.000Z"
+  },
+  "x2-examen-story": {
+    "buffer_id": "6b18dbb8ee4647a4ea5a3451",
+    "due": "2026-12-10T14:20:00.000Z"
   }
 }
