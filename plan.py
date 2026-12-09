@@ -122,6 +122,14 @@ def status():
     names = [f["name"] for f in t]
     print("POST-VELDEN", names)
     extra = " ".join(n for n in ["status", "sentAt", "error", "errorMessage", "externalLink", "text"] if n in names and n != "error")
+    pt = gql('query{ __type(name:"Post"){ fields { name type { name kind ofType { name } } } } }')["__type"]["fields"]
+    ef = [f for f in pt if f["name"] == "error"][0]["type"]
+    en = ef["name"] or (ef["ofType"] or {}).get("name")
+    et = gql('query($n:String!){ __type(name:$n){ fields { name type { name kind } } } }', {"n": en})["__type"] if en else None
+    if et: et["fields"] = [f for f in et["fields"] if f["type"]["kind"] in ("SCALAR", "ENUM")]
+    print("ERRTYPE", et)
+    if et:
+        extra += " error { " + " ".join(f["name"] for f in et["fields"]) + " }"
     for st in ["sent", "error", "sending", "scheduled"]:
         try:
             r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:20, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
