@@ -145,5 +145,13 @@
   "x2-bad-story": {
     "buffer_id": "6b1a3139eaf8fcd7aca5a953",
     "due": "2026-12-11T14:20:00.000Z"
+  },
+  "w2-dag6": {
+    "buffer_id": "6b1ad75ddebf858b01a9abfa",
+    "due": "2026-12-12T03:00:00.000Z"
+  },
+  "w2-dag6-story": {
+    "buffer_id": "6b1ad75d7f20d0980dfce3c5",
+    "due": "2026-12-12T03:20:00.000Z"
   }
 }
