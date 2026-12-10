@@ -130,12 +130,17 @@ def status():
     print("ERRTYPE", et)
     if et:
         extra += " error { " + " ".join(f["name"] for f in et["fields"]) + " }"
+    sent_texts = set()
     for st in ["sent", "error", "sending", "scheduled"]:
         try:
             r = gql("query($o:OrganizationId!,$c:[ChannelId!]){ posts(first:20, input:{organizationId:$o, filter:{channelIds:$c, status:[%s]}}){ edges { node { id dueAt %s } } } }" % (st, extra),
                     {"o": ORG_ID, "c": [ch]})
             for e in r["posts"]["edges"]:
-                n = e["node"]; t = n.pop("text", "") or ""; n["text"] = t[:60]; print("STATUS", st, json.dumps(n)[:900])
+                n = e["node"]; t = n.pop("text", "") or ""; n["text"] = t[:60]
+                if st == "sent" and t: sent_texts.add(t[:200])
+                if st == "error" and t and t[:200] in sent_texts:
+                    print("STATUS later-gelukt", json.dumps({"dueAt": n["dueAt"], "text": n["text"]})); continue
+                print("STATUS", st, json.dumps(n)[:900])
         except SystemExit as ex:
             print("STATUS-FOUT", st, ex)
 
