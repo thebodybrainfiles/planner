@@ -153,5 +153,13 @@
   "w2-dag6-story": {
     "buffer_id": "6b1ad75d7f20d0980dfce3c5",
     "due": "2026-12-12T03:20:00.000Z"
+  },
+  "x2-dankbaar": {
+    "buffer_id": "6b1b8080661563a3c28413e6",
+    "due": "2026-12-12T14:00:00.000Z"
+  },
+  "x2-dankbaar-story": {
+    "buffer_id": "6b1b8080f8a960ad80ea4038",
+    "due": "2026-12-12T14:20:00.000Z"
   }
 }
