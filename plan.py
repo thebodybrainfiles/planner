@@ -48,6 +48,8 @@ def expand(posts):
     """Elke post met 'story' krijgt automatisch een verhaal 20 min later."""
     out = []
     for p in posts:
+        if p.get("hold"):  # 'hold': true = tijdelijk niet plaatsen (blijft wel bewaard)
+            continue
         out.append(p)
         st = p.get("story")
         if st:
@@ -172,6 +174,12 @@ def main():
     wanted = {p["id"]: parse(p["due"]) for p in expand(schedule["posts"])}
     wanted_music = {p["id"]: (p.get("music") or {}).get("audioId") if isinstance(p.get("music"), dict) else p.get("music") for p in schedule["posts"]}
     for pid, info in list(planned.items()):
+        if pid not in wanted and parse(info["due"]) > now + timedelta(minutes=10):
+            r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+                    {"input": {"id": info["buffer_id"]}})
+            print(f"GEPAUZEERD {pid}: {r['deletePost']['__typename']}")
+            del planned[pid]
+            continue
         if pid in wanted_music and wanted_music[pid] and info.get("music") != wanted_music[pid] and parse(info["due"]) > now + timedelta(minutes=10):
             r = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
                     {"input": {"id": info["buffer_id"]}})
