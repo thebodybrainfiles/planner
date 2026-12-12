@@ -178,5 +178,14 @@
   "x2-bewegen-story": {
     "buffer_id": "6b1cd037e4127730e13f648d",
     "due": "2026-12-13T14:20:00.000Z"
+  },
+  "x2-natuur": {
+    "buffer_id": "6b1d73bae4127730e16f5b44",
+    "due": "2026-12-14T02:00:00.000Z",
+    "music": "3629624960687524"
+  },
+  "x2-natuur-story": {
+    "buffer_id": "6b1d73bb6424bceeb22816bd",
+    "due": "2026-12-14T02:20:00.000Z"
   }
 }
