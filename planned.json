@@ -170,5 +170,13 @@
   "x2-scherm-story": {
     "buffer_id": "6b1c2784f0acc85badd0a688",
     "due": "2026-12-13T02:20:00.000Z"
+  },
+  "x2-bewegen": {
+    "buffer_id": "6b1cd037f30f22d706a779f7",
+    "due": "2026-12-13T14:00:00.000Z"
+  },
+  "x2-bewegen-story": {
+    "buffer_id": "6b1cd037e4127730e13f648d",
+    "due": "2026-12-13T14:20:00.000Z"
   }
 }
