@@ -1,1 +1,914 @@
-{}
+{
+  "calm piano": [
+    {
+      "id": "134367083941949",
+      "title": "Moments Emotional",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 71561,
+      "type": "music"
+    },
+    {
+      "id": "624522329201744",
+      "title": "Moondust",
+      "displayArtist": "Flow Loris",
+      "creatorUsername": null,
+      "duration": 194895,
+      "type": "music"
+    },
+    {
+      "id": "2901292166597584",
+      "title": "Luna",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 124916,
+      "type": "music"
+    },
+    {
+      "id": "1146019905501527",
+      "title": "Dif",
+      "displayArtist": "Mike Block (Producer)",
+      "creatorUsername": null,
+      "duration": 190272,
+      "type": "music"
+    },
+    {
+      "id": "423124700418880",
+      "title": "Good Vibes",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 126580,
+      "type": "music"
+    },
+    {
+      "id": "2477944699150252",
+      "title": "Peaceful Piano",
+      "displayArtist": "Dr. Pheel",
+      "creatorUsername": null,
+      "duration": 176250,
+      "type": "music"
+    },
+    {
+      "id": "1955898858137826",
+      "title": "Obsession",
+      "displayArtist": "Daria Novo",
+      "creatorUsername": null,
+      "duration": 179910,
+      "type": "music"
+    },
+    {
+      "id": "5513486825393122",
+      "title": "Hidden Beneath",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 219924,
+      "type": "music"
+    },
+    {
+      "id": "1276293710124582",
+      "title": "Landscapes (Instrumental)",
+      "displayArtist": "Alex Blue",
+      "creatorUsername": null,
+      "duration": 229355,
+      "type": "music"
+    },
+    {
+      "id": "589255880851305",
+      "title": "Smile",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 127068,
+      "type": "music"
+    }
+  ],
+  "lofi": [
+    {
+      "id": "544713431841568",
+      "title": "Lofi Street",
+      "displayArtist": "bbox",
+      "creatorUsername": null,
+      "duration": 182050,
+      "type": "music"
+    },
+    {
+      "id": "624522329201744",
+      "title": "Moondust",
+      "displayArtist": "Flow Loris",
+      "creatorUsername": null,
+      "duration": 194895,
+      "type": "music"
+    },
+    {
+      "id": "302055452405923",
+      "title": "Me Gusta (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 170715,
+      "type": "music"
+    },
+    {
+      "id": "423124700418880",
+      "title": "Good Vibes",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 126580,
+      "type": "music"
+    },
+    {
+      "id": "2477944699150252",
+      "title": "Peaceful Piano",
+      "displayArtist": "Dr. Pheel",
+      "creatorUsername": null,
+      "duration": 176250,
+      "type": "music"
+    },
+    {
+      "id": "150504705576125",
+      "title": "Quirky Bossa (Vocals)",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 48000,
+      "type": "music"
+    },
+    {
+      "id": "5513486825393122",
+      "title": "Hidden Beneath",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 219924,
+      "type": "music"
+    },
+    {
+      "id": "1073312864916547",
+      "title": "Luz Do Sol (Loop)",
+      "displayArtist": "Caro Pierotto",
+      "creatorUsername": null,
+      "duration": 60010,
+      "type": "music"
+    },
+    {
+      "id": "1197857668796525",
+      "title": "Carry On (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 139805,
+      "type": "music"
+    },
+    {
+      "id": "1043917344672967",
+      "title": "Pop It",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 56840,
+      "type": "music"
+    },
+    {
+      "id": "912937830269606",
+      "title": "Lofi Return",
+      "displayArtist": "half.cool",
+      "creatorUsername": null,
+      "duration": 118860,
+      "type": "music"
+    },
+    {
+      "id": "1272137963366391",
+      "title": "Lofi Love (feat. Plum Soul)",
+      "displayArtist": "Jumbo",
+      "creatorUsername": null,
+      "duration": 208743,
+      "type": "music"
+    },
+    {
+      "id": "37788696224111486",
+      "title": "Lofi Jingle Bells",
+      "displayArtist": "Afterlight",
+      "creatorUsername": null,
+      "duration": 62951,
+      "type": "music"
+    },
+    {
+      "id": "722014056738966",
+      "title": "Lofi Funk",
+      "displayArtist": "half.cool",
+      "creatorUsername": null,
+      "duration": 138400,
+      "type": "music"
+    },
+    {
+      "id": "1066045312481746",
+      "title": "Lofi Dreams",
+      "displayArtist": "Neon Avenue",
+      "creatorUsername": null,
+      "duration": 63847,
+      "type": "music"
+    },
+    {
+      "id": "624445130386044",
+      "title": "Lofi Love",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 186050,
+      "type": "music"
+    },
+    {
+      "id": "1308088923495332",
+      "title": "Lofi Swag",
+      "displayArtist": "bbox",
+      "creatorUsername": null,
+      "duration": 157890,
+      "type": "music"
+    },
+    {
+      "id": "902471383520180",
+      "title": "LoFi Monday",
+      "displayArtist": "Otis McDonald",
+      "creatorUsername": null,
+      "duration": 179317,
+      "type": "music"
+    },
+    {
+      "id": "496700212782181",
+      "title": "Lofi Magic",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 152890,
+      "type": "music"
+    },
+    {
+      "id": "1213218503365575",
+      "title": "Lofi Memoir",
+      "displayArtist": "Adam Griffith",
+      "creatorUsername": null,
+      "duration": 174780,
+      "type": "music"
+    },
+    {
+      "id": "1340976656950287",
+      "title": "Lofi Vibes (Reels Sound - Reaction)",
+      "displayArtist": "POTG",
+      "creatorUsername": null,
+      "duration": 19710,
+      "type": "music"
+    },
+    {
+      "id": "6649404295148094",
+      "title": "Lofi Sunset",
+      "displayArtist": "Neko Fuzz",
+      "creatorUsername": null,
+      "duration": 190708,
+      "type": "music"
+    },
+    {
+      "id": "1116990936786838",
+      "title": "Lofi Magic (Reels Sound - Before & After)",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 26520,
+      "type": "music"
+    },
+    {
+      "id": "963982810863384",
+      "title": "LoFi&Chill (feat. My City Glory)",
+      "displayArtist": "Ross Lara",
+      "creatorUsername": null,
+      "duration": 172376,
+      "type": "music"
+    },
+    {
+      "id": "602395363936390",
+      "title": "LoFiLand",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 149631,
+      "type": "music"
+    }
+  ],
+  "ambient": [
+    {
+      "id": "2901292166597584",
+      "title": "Luna",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 124916,
+      "type": "music"
+    },
+    {
+      "id": "976299230340697",
+      "title": "Someday (Instrumental)",
+      "displayArtist": "Cy Curnin",
+      "creatorUsername": null,
+      "duration": 219000,
+      "type": "music"
+    },
+    {
+      "id": "150504705576125",
+      "title": "Quirky Bossa (Vocals)",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 48000,
+      "type": "music"
+    },
+    {
+      "id": "526481210037048",
+      "title": "Koreatown",
+      "displayArtist": "Sugartapes",
+      "creatorUsername": null,
+      "duration": 150050,
+      "type": "music"
+    },
+    {
+      "id": "1822151564904328",
+      "title": "Murder Mystery",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 188973,
+      "type": "music"
+    },
+    {
+      "id": "388232958426545",
+      "title": "Cherry Blossom",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 238071,
+      "type": "music"
+    },
+    {
+      "id": "1450347925774368",
+      "title": "Emotions",
+      "displayArtist": "Tokay",
+      "creatorUsername": null,
+      "duration": 235430,
+      "type": "music"
+    },
+    {
+      "id": "2009242373807814",
+      "title": "Guided Meditation (Instrumental)",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 320050,
+      "type": "music"
+    },
+    {
+      "id": "430954690923270",
+      "title": "Lumina",
+      "displayArtist": "Flow Loris",
+      "creatorUsername": null,
+      "duration": 199224,
+      "type": "music"
+    },
+    {
+      "id": "585527483942549",
+      "title": "Brilliant",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 113927,
+      "type": "music"
+    }
+  ],
+  "cinematic": [
+    {
+      "id": "1197857668796525",
+      "title": "Carry On (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 139805,
+      "type": "music"
+    },
+    {
+      "id": "3235877029922052",
+      "title": "Love Returns",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 183751,
+      "type": "music"
+    },
+    {
+      "id": "1398708005534148",
+      "title": "Walk",
+      "displayArtist": "LAVLO",
+      "creatorUsername": null,
+      "duration": 63400,
+      "type": "music"
+    },
+    {
+      "id": "24357110390657450",
+      "title": "Elevate",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 114844,
+      "type": "music"
+    },
+    {
+      "id": "1977874879324757",
+      "title": "Puppet Picnic",
+      "displayArtist": "Global Genius",
+      "creatorUsername": null,
+      "duration": 134460,
+      "type": "music"
+    },
+    {
+      "id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "displayArtist": "Mike Floss",
+      "creatorUsername": null,
+      "duration": 127863,
+      "type": "music"
+    },
+    {
+      "id": "4099052337027078",
+      "title": "Nordic Saga (feat Cullen Luper) (Instrumental)",
+      "displayArtist": "Daria Novo",
+      "creatorUsername": null,
+      "duration": 178286,
+      "type": "music"
+    },
+    {
+      "id": "1013491503978128",
+      "title": "Movie Magic",
+      "displayArtist": "Global Genius",
+      "creatorUsername": null,
+      "duration": 179165,
+      "type": "music"
+    },
+    {
+      "id": "1372666635060078",
+      "title": "Breathtaker",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 60035,
+      "type": "music"
+    },
+    {
+      "id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 141824,
+      "type": "music"
+    },
+    {
+      "id": "4853187504736785",
+      "title": "Cinematic Trip Downtown",
+      "displayArtist": "Mark David Lee",
+      "creatorUsername": null,
+      "duration": 114830,
+      "type": "music"
+    },
+    {
+      "id": "1224866571907397",
+      "title": "Cinematic Journey",
+      "displayArtist": "Global Genius",
+      "creatorUsername": null,
+      "duration": 182860,
+      "type": "music"
+    }
+  ],
+  "acoustic guitar": [
+    {
+      "id": "523270413537344",
+      "title": "Rock Out",
+      "displayArtist": "Ecklectic Music",
+      "creatorUsername": null,
+      "duration": 176720,
+      "type": "music"
+    },
+    {
+      "id": "1681984019700492",
+      "title": "Feeling Good",
+      "displayArtist": "Neon Avenue",
+      "creatorUsername": null,
+      "duration": 61399,
+      "type": "music"
+    },
+    {
+      "id": "473815599863496",
+      "title": "Glass Piano",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 164563,
+      "type": "music"
+    },
+    {
+      "id": "790840559270029",
+      "title": "Number One",
+      "displayArtist": "Charlie Peacock",
+      "creatorUsername": null,
+      "duration": 237890,
+      "type": "music"
+    },
+    {
+      "id": "526825256283644",
+      "title": "Beautiful, You Are (Instrumental)",
+      "displayArtist": "Ruby Amanfu",
+      "creatorUsername": null,
+      "duration": 160684,
+      "type": "music"
+    },
+    {
+      "id": "1026828380349972",
+      "title": "Telling The Story",
+      "displayArtist": "Auralux",
+      "creatorUsername": null,
+      "duration": 60835,
+      "type": "music"
+    },
+    {
+      "id": "2055735955041896",
+      "title": "Fields Of Gold",
+      "displayArtist": "Goldenrod",
+      "creatorUsername": null,
+      "duration": 79165,
+      "type": "music"
+    },
+    {
+      "id": "176637328676799",
+      "title": "Good Intentions",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 116709,
+      "type": "music"
+    },
+    {
+      "id": "1011178941789966",
+      "title": "Riverbank",
+      "displayArtist": "Goldenrod",
+      "creatorUsername": null,
+      "duration": 78050,
+      "type": "music"
+    },
+    {
+      "id": "745096147157570",
+      "title": "Museum 30s",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 30857,
+      "type": "music"
+    }
+  ],
+  "chill": [
+    {
+      "id": "2301778509958269",
+      "title": "Let Me Love You (feat. Ariza)",
+      "displayArtist": "Julia Gartha",
+      "creatorUsername": null,
+      "duration": 178680,
+      "type": "music"
+    },
+    {
+      "id": "1388161098514399",
+      "title": "Happy Days",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 143830,
+      "type": "music"
+    },
+    {
+      "id": "134367083941949",
+      "title": "Moments Emotional",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 71561,
+      "type": "music"
+    },
+    {
+      "id": "624522329201744",
+      "title": "Moondust",
+      "displayArtist": "Flow Loris",
+      "creatorUsername": null,
+      "duration": 194895,
+      "type": "music"
+    },
+    {
+      "id": "2901292166597584",
+      "title": "Luna",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 124916,
+      "type": "music"
+    },
+    {
+      "id": "153881445338907",
+      "title": "Texas Roadhouse Blues",
+      "displayArtist": "Brent Bourgeois",
+      "creatorUsername": null,
+      "duration": 197765,
+      "type": "music"
+    },
+    {
+      "id": "505113355148554",
+      "title": "Superman",
+      "displayArtist": "ROMderful",
+      "creatorUsername": null,
+      "duration": 182266,
+      "type": "music"
+    },
+    {
+      "id": "622819303274042",
+      "title": "Good Time",
+      "displayArtist": "Alex Blue",
+      "creatorUsername": null,
+      "duration": 141092,
+      "type": "music"
+    },
+    {
+      "id": "302055452405923",
+      "title": "Me Gusta (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 170715,
+      "type": "music"
+    },
+    {
+      "id": "248622797387636",
+      "title": "So Good",
+      "displayArtist": "Alex Blue",
+      "creatorUsername": null,
+      "duration": 221016,
+      "type": "music"
+    },
+    {
+      "id": "1549844805388281",
+      "title": "Chill",
+      "displayArtist": "Brinda",
+      "creatorUsername": null,
+      "duration": 198963,
+      "type": "music"
+    },
+    {
+      "id": "1017754917512413",
+      "title": "Chilled Ice",
+      "displayArtist": "Lightbox Music",
+      "creatorUsername": null,
+      "duration": 80516,
+      "type": "music"
+    },
+    {
+      "id": "1578100402861586",
+      "title": "Chill And Relax Too",
+      "displayArtist": "bbox",
+      "creatorUsername": null,
+      "duration": 168049,
+      "type": "music"
+    },
+    {
+      "id": "246995374235644",
+      "title": "Chill Pill Prescription",
+      "displayArtist": "Global Genius",
+      "creatorUsername": null,
+      "duration": 152120,
+      "type": "music"
+    },
+    {
+      "id": "669560358900982",
+      "title": "Chill Beat Lofi (Reels Sound - Photo Dump)",
+      "displayArtist": "POTG",
+      "creatorUsername": null,
+      "duration": 13550,
+      "type": "music"
+    },
+    {
+      "id": "666334169116862",
+      "title": "Chill Vibes Lofi (Reels Sound - Listicle)",
+      "displayArtist": "POTG",
+      "creatorUsername": null,
+      "duration": 12612,
+      "type": "music"
+    },
+    {
+      "id": "1502865884855162",
+      "title": "Chill With Me One More Time",
+      "displayArtist": "PiNKSHGRFNGR",
+      "creatorUsername": null,
+      "duration": 174336,
+      "type": "music"
+    },
+    {
+      "id": "254136441054921",
+      "title": "Chilly",
+      "displayArtist": "Kolektivo",
+      "creatorUsername": null,
+      "duration": 165091,
+      "type": "music"
+    },
+    {
+      "id": "4126924310773516",
+      "title": "Chill Party",
+      "displayArtist": "erloom",
+      "creatorUsername": null,
+      "duration": 60080,
+      "type": "music"
+    },
+    {
+      "id": "1459873868055975",
+      "title": "Chill Night",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 183220,
+      "type": "music"
+    },
+    {
+      "id": "2255443357871047",
+      "title": "Chilly Willy",
+      "displayArtist": "Charlie Peacock",
+      "creatorUsername": null,
+      "duration": 325333,
+      "type": "music"
+    },
+    {
+      "id": "398977771097849",
+      "title": "Chiller",
+      "displayArtist": "Black Box",
+      "creatorUsername": null,
+      "duration": 194231,
+      "type": "music"
+    },
+    {
+      "id": "549575962512756",
+      "title": "Chill Night",
+      "displayArtist": "Black Box",
+      "creatorUsername": null,
+      "duration": 186461,
+      "type": "music"
+    },
+    {
+      "id": "284869112613073",
+      "title": "Chillhead",
+      "displayArtist": "Ross Lara",
+      "creatorUsername": null,
+      "duration": 151948,
+      "type": "music"
+    },
+    {
+      "id": "1119326141504254",
+      "title": "Chilli Dog",
+      "displayArtist": "Man DeLorean",
+      "creatorUsername": null,
+      "duration": 136216,
+      "type": "music"
+    }
+  ],
+  "emotional piano": [
+    {
+      "id": "134367083941949",
+      "title": "Moments Emotional",
+      "displayArtist": "Scott Dugdale",
+      "creatorUsername": null,
+      "duration": 71561,
+      "type": "music"
+    },
+    {
+      "id": "5513486825393122",
+      "title": "Hidden Beneath",
+      "displayArtist": "Sam Marshall",
+      "creatorUsername": null,
+      "duration": 219924,
+      "type": "music"
+    },
+    {
+      "id": "1197857668796525",
+      "title": "Carry On (Instrumental)",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 139805,
+      "type": "music"
+    },
+    {
+      "id": "1450347925774368",
+      "title": "Emotions",
+      "displayArtist": "Tokay",
+      "creatorUsername": null,
+      "duration": 235430,
+      "type": "music"
+    },
+    {
+      "id": "1123342089228911",
+      "title": "The Best Day",
+      "displayArtist": "Ruby Amanfu",
+      "creatorUsername": null,
+      "duration": 130317,
+      "type": "music"
+    },
+    {
+      "id": "1418770625449048",
+      "title": "Love Is Like The Wind",
+      "displayArtist": "Ross Lara",
+      "creatorUsername": null,
+      "duration": 266170,
+      "type": "music"
+    },
+    {
+      "id": "296861997666070",
+      "title": "The Nature Of Memories",
+      "displayArtist": "Dhruv Goel",
+      "creatorUsername": null,
+      "duration": 152354,
+      "type": "music"
+    },
+    {
+      "id": "954265876232572",
+      "title": "Nostalgic Piano Reverie",
+      "displayArtist": "Daria Novo",
+      "creatorUsername": null,
+      "duration": 172014,
+      "type": "music"
+    },
+    {
+      "id": "1372666635060078",
+      "title": "Breathtaker",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 60035,
+      "type": "music"
+    },
+    {
+      "id": "1866485437031985",
+      "title": "Understory",
+      "displayArtist": "Ross Lara",
+      "creatorUsername": null,
+      "duration": 317873,
+      "type": "music"
+    }
+  ],
+  "soft indie": [
+    {
+      "id": "226065877006928",
+      "title": "Vayam",
+      "displayArtist": "Satish Raghunathan",
+      "creatorUsername": null,
+      "duration": 172040,
+      "type": "music"
+    },
+    {
+      "id": "1803923983802801",
+      "title": "Om",
+      "displayArtist": "stereogully",
+      "creatorUsername": null,
+      "duration": 131621,
+      "type": "music"
+    },
+    {
+      "id": "1043917344672967",
+      "title": "Pop It",
+      "displayArtist": "Giulio Cercato",
+      "creatorUsername": null,
+      "duration": 56840,
+      "type": "music"
+    },
+    {
+      "id": "1433042528097707",
+      "title": "Main Character",
+      "displayArtist": "stereogully",
+      "creatorUsername": null,
+      "duration": 117440,
+      "type": "music"
+    },
+    {
+      "id": "349991522078777",
+      "title": "Vasona",
+      "displayArtist": "Lyle Workman",
+      "creatorUsername": null,
+      "duration": 82807,
+      "type": "music"
+    },
+    {
+      "id": "940801659698021",
+      "title": "Bluebird",
+      "displayArtist": "Elad Marish",
+      "creatorUsername": null,
+      "duration": 175513,
+      "type": "music"
+    },
+    {
+      "id": "261216951467888",
+      "title": "Bageshri Dhun (feat. Amit Kumar Das & Indranil Mallick)",
+      "displayArtist": "Jim Santi Owen (Producer)",
+      "creatorUsername": null,
+      "duration": 278179,
+      "type": "music"
+    },
+    {
+      "id": "1407211737277021",
+      "title": "Velvet",
+      "displayArtist": "stereogully",
+      "creatorUsername": null,
+      "duration": 126065,
+      "type": "music"
+    },
+    {
+      "id": "607917953812167",
+      "title": "The Simple Life",
+      "displayArtist": "Dhruv Goel",
+      "creatorUsername": null,
+      "duration": 153040,
+      "type": "music"
+    },
+    {
+      "id": "473815599863496",
+      "title": "Glass Piano",
+      "displayArtist": "Ella Joy Meir",
+      "creatorUsername": null,
+      "duration": 164563,
+      "type": "music"
+    }
+  ]
+}
