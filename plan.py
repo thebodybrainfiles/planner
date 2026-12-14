@@ -108,8 +108,8 @@ def audio_search(terms):
     for t in terms:
         try:
             res = gql("""query($i: %s!){ searchInstagramAudio(input:$i){ __typename
-                ... on InstagramAudioCatalogSuccess { audio { id title displayArtist creatorUsername duration type } }
-                ... on ChannelRefreshRequired { message } } }""" % tn, {"i": {"channelId": ch, qf: t}})
+                ... on SearchInstagramAudioSuccess { audio { id title displayArtist creatorUsername duration type } }
+                ... on ChannelRefreshRequired { message } } }""" % tn, {"i": {"channelId": ch, qf: t, "audioType": "music"}})
             res = res["searchInstagramAudio"]
             found[t] = res.get("audio") or res
             for a in (res.get("audio") or [])[:12]:
