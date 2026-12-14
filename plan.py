@@ -90,6 +90,34 @@ def audio_info():
         print("CATALOG-FOUT", ex)
     json.dump(out, open("audio-trending.json", "w"), indent=2)
 
+
+def audio_search(terms):
+    """INTROSPECT=search:piano;lofi -> zoekt muziek in de Instagram-bibliotheek (alleen tonen)."""
+    q = gql('query{ __type(name:"Query"){ fields { name args { name type { name kind ofType { name } } } } } }')
+    f = [x for x in q["__type"]["fields"] if x["name"] == "searchInstagramAudio"][0]
+    print("ARGS", json.dumps(f["args"]))
+    tn = f["args"][0]["type"].get("name") or f["args"][0]["type"]["ofType"]["name"]
+    r = gql('query($n:String!){ __type(name:$n){ inputFields { name type { name kind ofType { name } } } } }', {"n": tn})
+    print("INPUT", tn, json.dumps(r))
+    r2 = gql('query{ __type(name:"SearchInstagramAudioPayload"){ possibleTypes { name fields { name } } } }')
+    print("PAYLOAD", json.dumps(r2))
+    ch, _ = instagram_channel()
+    names = [x["name"] for x in r["__type"]["inputFields"]]
+    qf = [n for n in names if n in ("query", "searchQuery", "q", "term", "keyword")][0]
+    found = {}
+    for t in terms:
+        try:
+            res = gql("""query($i: %s!){ searchInstagramAudio(input:$i){ __typename
+                ... on InstagramAudioCatalogSuccess { audio { id title displayArtist creatorUsername duration type } }
+                ... on ChannelRefreshRequired { message } } }""" % tn, {"i": {"channelId": ch, qf: t}})
+            res = res["searchInstagramAudio"]
+            found[t] = res.get("audio") or res
+            for a in (res.get("audio") or [])[:12]:
+                print("ZOEK", t, "|", a["id"], "|", a["title"], "|", a.get("displayArtist"), "|", a.get("creatorUsername"), "|", a["duration"] // 1000, "s |", a["type"])
+        except SystemExit as ex:
+            print("ZOEK-FOUT", t, ex)
+    json.dump(found, open("audio-trending.json", "w"), indent=2)
+
 _CATALOG = None
 def trending_audio(ch):
     global _CATALOG
@@ -149,6 +177,8 @@ def status():
 def main():
     if os.environ.get("INTROSPECT") == "audio":
         audio_info(); return
+    if (os.environ.get("INTROSPECT") or "").startswith("search:"):
+        audio_search(os.environ["INTROSPECT"][7:].split(";")); return
     if os.environ.get("INTROSPECT") == "status":
         status(); return
     if os.environ.get("INTROSPECT"):
