@@ -197,5 +197,14 @@
   "w3-zitten-story": {
     "buffer_id": "6b216ed80d561e904c0f9fa6",
     "due": "2026-12-17T02:20:00.000Z"
+  },
+  "w3-zonnebrand": {
+    "buffer_id": "6b220a92ff6a692064696240",
+    "due": "2026-12-17T14:00:00.000Z",
+    "music": "3629624960687524"
+  },
+  "w3-zonnebrand-story": {
+    "buffer_id": "6b220a9239263067903cf629",
+    "due": "2026-12-17T14:20:00.000Z"
   }
 }
