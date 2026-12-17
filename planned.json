@@ -215,5 +215,14 @@
   "w3-kracht-story": {
     "buffer_id": "6b22b2c580b9cf0bac0fc131",
     "due": "2026-12-18T02:20:00.000Z"
+  },
+  "w3-bedtijd": {
+    "buffer_id": "6b240425695db352ad7ee638",
+    "due": "2026-12-19T02:00:00.000Z",
+    "music": "3629624960687524"
+  },
+  "w3-bedtijd-story": {
+    "buffer_id": "6b240425695db352ad7ee639",
+    "due": "2026-12-19T02:20:00.000Z"
   }
 }
